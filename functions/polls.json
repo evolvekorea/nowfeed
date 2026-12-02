@@ -178,5 +178,17 @@
   "retirement-hometown-move-parents-different-plans": [
     "positive",
     "negative"
+  ],
+  "family-event-planning-and-birthday-soup-call": [
+    "positive",
+    "negative"
+  ],
+  "twenty-year-friends-unable-to-attend-wedding": [
+    "positive",
+    "negative"
+  ],
+  "birthday-seaweed-soup-and-shared-table-setting": [
+    "positive",
+    "negative"
   ]
 }
