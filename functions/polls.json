@@ -202,5 +202,17 @@
   "separate-calls-and-visits-to-husbands-relatives": [
     "positive",
     "negative"
+  ],
+  "noise-complaint-note-while-couple-away-at-work": [
+    "positive",
+    "negative"
+  ],
+  "grocery-corn-for-grandmothers-chicken-misunderstanding": [
+    "positive",
+    "negative"
+  ],
+  "cafe-worker-asked-to-pick-payment-card": [
+    "positive",
+    "negative"
   ]
 }
