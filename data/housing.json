@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T07:01:10.097Z",
-  "displayTime": "2026.12.03 16:01",
+  "updatedAt": "2026-12-04T07:50:44.629Z",
+  "displayTime": "2026.12.04 16:50",
   "items": [
     {
       "id": "2026000589-2026000589",
@@ -146,17 +146,17 @@
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000568&pblancNo=2026000568"
     },
     {
-      "id": "2026000618-2026000618",
-      "name": "의왕역 한신더휴(조합원 취소분)",
+      "id": "2026000619-2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
       "region": "경기",
       "type": "민영",
-      "address": "경기도 의왕시 삼동 244-1번지 일원",
-      "households": 16,
-      "publishedDate": "2026-12-02",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "households": 5,
+      "publishedDate": "2026-12-03",
       "startDate": "2026-12-14",
-      "endDate": "2026-12-17",
+      "endDate": "2026-12-15",
       "status": "접수 예정",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618"
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619"
     }
   ]
 }
