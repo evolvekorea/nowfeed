@@ -214,5 +214,17 @@
   "cafe-worker-asked-to-pick-payment-card": [
     "positive",
     "negative"
+  ],
+  "three-hours-earlier-finish-for-lower-monthly-pay": [
+    "positive",
+    "negative"
+  ],
+  "new-employee-hesitates-over-mentors-shared-food": [
+    "positive",
+    "negative"
+  ],
+  "overtime-taxi-sharing-detour-and-unpaid-fares": [
+    "positive",
+    "negative"
   ]
 }
