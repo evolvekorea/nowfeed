@@ -226,5 +226,17 @@
   "overtime-taxi-sharing-detour-and-unpaid-fares": [
     "positive",
     "negative"
+  ],
+  "business-trip-dinner-fund-absent-coworker-share": [
+    "positive",
+    "negative"
+  ],
+  "new-coworker-asks-unfamiliar-condolence-term": [
+    "positive",
+    "negative"
+  ],
+  "coworker-takes-two-eggs-and-noodle-portions": [
+    "positive",
+    "negative"
   ]
 }
