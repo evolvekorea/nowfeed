@@ -238,5 +238,17 @@
   "coworker-takes-two-eggs-and-noodle-portions": [
     "positive",
     "negative"
+  ],
+  "returned-item-drinks-at-the-door-without-invitation": [
+    "positive",
+    "negative"
+  ],
+  "servers-customer-tips-and-shared-snack-money": [
+    "positive",
+    "negative"
+  ],
+  "upstairs-pet-noise-before-dawn-and-training-wait": [
+    "positive",
+    "negative"
   ]
 }
