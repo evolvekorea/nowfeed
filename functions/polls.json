@@ -250,5 +250,17 @@
   "upstairs-pet-noise-before-dawn-and-training-wait": [
     "positive",
     "negative"
+  ],
+  "cheaper-bread-substitute-and-melted-pickup-ice-cream": [
+    "positive",
+    "negative"
+  ],
+  "new-employees-packed-lunch-and-repeated-tasting-requests": [
+    "positive",
+    "negative"
+  ],
+  "carpool-ends-after-monthly-bus-fare-offer": [
+    "positive",
+    "negative"
   ]
 }
