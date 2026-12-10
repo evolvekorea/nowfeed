@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-09T19:26:08.548Z",
-  "displayTime": "12. 09. 20:15",
+  "updatedAt": "2026-12-10T08:33:30.312Z",
+  "displayTime": "12. 10. 16:15",
   "marketStatus": "CLOSE",
   "kospi": {
-    "price": "5,260.88",
-    "change": "-67.53",
-    "changePercent": "-1.27",
-    "direction": "FALLING",
+    "price": "5,351.09",
+    "change": "90.21",
+    "changePercent": "1.71",
+    "direction": "RISING",
     "marketStatus": "CLOSE",
-    "tradedAt": "2026-12-09T11:15:00.000Z",
-    "fetchedAt": "2026-12-09T19:26:08.548Z",
+    "tradedAt": "2026-12-10T07:15:00.000Z",
+    "fetchedAt": "2026-12-10T08:33:30.312Z",
     "sourceStatus": "ok"
   },
   "kosdaq": {
-    "price": "724.63",
-    "change": "-4.90",
-    "changePercent": "-0.67",
-    "direction": "FALLING",
+    "price": "733.78",
+    "change": "9.15",
+    "changePercent": "1.26",
+    "direction": "RISING",
     "marketStatus": "CLOSE",
-    "tradedAt": "2026-12-09T11:15:00.000Z",
-    "fetchedAt": "2026-12-09T19:26:08.548Z",
+    "tradedAt": "2026-12-10T07:15:00.000Z",
+    "fetchedAt": "2026-12-10T08:33:30.312Z",
     "sourceStatus": "ok"
   },
   "usdkrw": {
-    "price": 1323.9085465,
+    "price": 1321.280045,
     "base": "USD",
     "quote": "KRW",
-    "fetchedAt": "2026-12-09T19:26:08.548Z",
+    "fetchedAt": "2026-12-10T08:33:30.312Z",
     "sourceStatus": "ok"
   },
-  "lastAttemptAt": "2026-12-09T19:26:08.548Z"
+  "lastAttemptAt": "2026-12-10T08:33:30.312Z"
 }
