@@ -262,5 +262,17 @@
   "carpool-ends-after-monthly-bus-fare-offer": [
     "positive",
     "negative"
+  ],
+  "gifted-cafe-coffee-and-return-for-syrup": [
+    "positive",
+    "negative"
+  ],
+  "customers-tip-left-with-payment-and-boss-settlement": [
+    "positive",
+    "negative"
+  ],
+  "shared-office-snacks-and-leftover-cookie-comparison": [
+    "positive",
+    "negative"
   ]
 }
