@@ -274,5 +274,17 @@
   "shared-office-snacks-and-leftover-cookie-comparison": [
     "positive",
     "negative"
+  ],
+  "lunch-break-family-phone-call-and-workplace-rules": [
+    "positive",
+    "negative"
+  ],
+  "small-appetite-shared-lunch-and-meal-allowance": [
+    "positive",
+    "negative"
+  ],
+  "same-price-different-lunch-menu-and-office-pressure": [
+    "positive",
+    "negative"
   ]
 }
