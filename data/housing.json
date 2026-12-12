@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T09:09:34.916Z",
-  "displayTime": "2026.12.11 18:09",
+  "updatedAt": "2026-12-12T05:47:22.551Z",
+  "displayTime": "2026.12.12 14:47",
   "items": [
     {
       "id": "2026000595-2026000595",
@@ -79,6 +79,84 @@
       "endDate": "2026-12-18",
       "status": "접수 예정",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
+    },
+    {
+      "id": "2026000644-2026000644",
+      "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+      "region": "경기",
+      "type": "국민",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+      "households": 301,
+      "publishedDate": "2026-12-11",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-05",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
+    },
+    {
+      "id": "2026000635-2026000635",
+      "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+      "region": "경기",
+      "type": "민영",
+      "address": "경기도 시흥시 은행동 289-31번지 일원",
+      "households": 3,
+      "publishedDate": "2026-12-11",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-22",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635"
+    },
+    {
+      "id": "2026000629-2026000629",
+      "name": "힐스테이트 울산역리버포레",
+      "region": "울산",
+      "type": "민영",
+      "address": "울산광역시 울주군 삼남읍 신화리 1625번지 일원",
+      "households": 436,
+      "publishedDate": "2026-12-11",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-23",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629"
+    },
+    {
+      "id": "2026000624-2026000624",
+      "name": "e편한세상 센텀 리버루체",
+      "region": "부산",
+      "type": "민영",
+      "address": "부산광역시 해운대구 반여동 668-1번지 일원",
+      "households": 259,
+      "publishedDate": "2026-12-11",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-23",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624"
+    },
+    {
+      "id": "2026000610-2026000610",
+      "name": "남한산성입구역 한신더휴 아르크엘",
+      "region": "경기",
+      "type": "민영",
+      "address": "경기도 성남시 중원구 금광동 4071번지 일원",
+      "households": 140,
+      "publishedDate": "2026-12-11",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-24",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610"
+    },
+    {
+      "id": "2026000609-2026000609",
+      "name": "대신 해모로 클래시움",
+      "region": "부산",
+      "type": "민영",
+      "address": "부산광역시 서구 서대신동3가 662번지 일원",
+      "households": 258,
+      "publishedDate": "2026-12-11",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-23",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609"
     }
   ]
 }
