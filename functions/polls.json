@@ -286,5 +286,17 @@
   "same-price-different-lunch-menu-and-office-pressure": [
     "positive",
     "negative"
+  ],
+  "brunch-photo-broken-plate-and-replacement": [
+    "positive",
+    "negative"
+  ],
+  "regulars-brought-beef-to-pork-bbq": [
+    "positive",
+    "negative"
+  ],
+  "closed-chicken-shop-ten-coupons-next-branch": [
+    "positive",
+    "negative"
   ]
 }
