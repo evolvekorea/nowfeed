@@ -25,10 +25,10 @@
   const element=(tag,text,className)=>{const el=document.createElement(tag);el.textContent=text;if(className)el.className=className;return el;};
   function storyImage(post, loading='lazy') {
     const image=element('img','');
-    image.src='/images/og-'+post.id+'.png';
+    image.src=post.thumbnail || '/images/og-'+post.id+'.png';
     image.alt='';
     image.loading=loading;
-    image.addEventListener('error',()=>{image.hidden=true;});
+    image.addEventListener('error',()=>{image.src='/images/og-'+post.id+'.png';},{once:true});
     return image;
   }
 

@@ -1,471 +1,575 @@
 [
   {
     "id": "closed-chicken-shop-ten-coupons-next-branch",
-    "title": "단골 치킨집이 문을 닫았으니 쿠폰 10장을 옆 동네에서 쓰겠다는 손님",
-    "summary": "다른 지점 쿠폰을 받기 어렵다고 안내하자 마감 무렵 손님이 다시 전화를 걸었습니다.",
+    "title": "단골 치킨집이 폐업했어요. 쿠폰 10장, 다른 지점에서도 받아 줘야 할까요?",
+    "summary": "한 손님이 문을 닫은 지점에서 모은 치킨 쿠폰 열 장을 쓰겠다고 했습니다. 직원이 어렵다고 안내하자 마감 때 다시 전화가 왔습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-14T08:00:57.164968+09:00",
-    "updatedAt": "2026-12-14T08:00:57.164968+09:00",
-    "url": "articles/2026/12/closed-chicken-shop-ten-coupons-next-branch/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/closed-chicken-shop-ten-coupons-next-branch/",
+    "topic": "service",
+    "thumbnail": "/images/list/closed-chicken-shop-ten-coupons-next-branch.webp"
   },
   {
     "id": "regulars-brought-beef-to-pork-bbq",
-    "title": "삼겹살 두 인분 시킨 단골 두 분, 불판 위엔 가져온 소고기가 있었습니다",
-    "summary": "추가 주문 없이 고기를 계속 굽던 손님들에게 사장님은 계산할 때 이야기를 꺼냈습니다.",
+    "title": "삼겹살집에서 가져온 소고기를 구운 단골, 언제 말해야 할까요?",
+    "summary": "삼겹살 두 인분을 시킨 손님들은 추가 주문 없이 고기를 계속 구웠습니다. 사장님은 두 사람이 계산할 때야 말을 꺼냈습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-14T08:00:56.164968+09:00",
-    "updatedAt": "2026-12-14T08:00:56.164968+09:00",
-    "url": "articles/2026/12/regulars-brought-beef-to-pork-bbq/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/regulars-brought-beef-to-pork-bbq/",
+    "topic": "service",
+    "thumbnail": "/images/list/regulars-brought-beef-to-pork-bbq.webp"
   },
   {
     "id": "brunch-photo-broken-plate-and-replacement",
-    "title": "손님이 사진 찍다 접시를 깨뜨려 한 상을 다시 차렸어요. 그릇값을 말씀드렸어야 할까요?",
-    "summary": "브런치 카페 사장이 음료까지 새로 내고도 아쉬움이 남은 이유를 전했습니다.",
+    "title": "카페에서 사진 찍다 접시를 깬 손님, 그릇값을 받아야 할까요?",
+    "summary": "휴대전화가 접시 위로 떨어져 음식에 파편이 튀었습니다. 브런치와 음료를 다시 내준 사장님은 식사 후 손님이 떠난 걸 알았습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-14T08:00:55.164968+09:00",
-    "updatedAt": "2026-12-14T08:00:55.164968+09:00",
-    "url": "articles/2026/12/brunch-photo-broken-plate-and-replacement/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/brunch-photo-broken-plate-and-replacement/",
+    "topic": "service",
+    "thumbnail": "/images/list/brunch-photo-broken-plate-and-replacement.webp"
   },
   {
     "id": "same-price-different-lunch-menu-and-office-pressure",
-    "title": "매일 국밥을 먹다 같은 가격의 뼈해장국을 시켰더니, 메뉴를 통일하랍니다",
-    "summary": "다른 점심 메뉴를 골랐다가 지적받았습니다.",
+    "title": "회사 점심 메뉴 통일, 같은 가격의 뼈해장국도 안 될까요?",
+    "summary": "매일 국밥을 먹다가 하루는 같은 값의 뼈해장국을 주문했습니다. 상사는 음식을 빨리 받으려면 메뉴를 맞추라고 했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-13T08:08:25.412427+09:00",
-    "updatedAt": "2026-12-13T08:08:25.412427+09:00",
-    "url": "articles/2026/12/same-price-different-lunch-menu-and-office-pressure/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/same-price-different-lunch-menu-and-office-pressure/",
+    "topic": "lunch",
+    "thumbnail": "/images/list/same-price-different-lunch-menu-and-office-pressure.webp"
   },
   {
     "id": "small-appetite-shared-lunch-and-meal-allowance",
-    "title": "김밥 한 줄도 남기는데, 상사들은 매번 셋이 나눠 먹는 점심을 고릅니다",
-    "summary": "공동 메뉴로 바뀐 점심, 적게 먹는 작성자는 식비가 부담됐습니다.",
+    "title": "소식하는데 회사 점심은 늘 3인분을 나눠 먹어요. 따로 먹어도 될까요?",
+    "summary": "김밥 한 줄도 남기는 직원이 상사 두 명과 점심을 나눠 먹게 됐습니다. 식비가 급여에 포함된 식대를 넘기면서 따로 먹자고 했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-13T08:08:24.412427+09:00",
-    "updatedAt": "2026-12-13T08:08:24.412427+09:00",
-    "url": "articles/2026/12/small-appetite-shared-lunch-and-meal-allowance/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/small-appetite-shared-lunch-and-meal-allowance/",
+    "topic": "lunch",
+    "thumbnail": "/images/list/small-appetite-shared-lunch-and-meal-allowance.webp"
   },
   {
     "id": "lunch-break-family-phone-call-and-workplace-rules",
-    "title": "점심시간에 아버지 전화를 받았는데, 업무시간이라며 휴대폰을 쓰지 말랍니다",
-    "summary": "휴식으로 안내받은 점심에 가족 전화를 받았다가 지적받았습니다.",
+    "title": "직장 점심시간에 가족 전화를 받았더니 휴대폰을 쓰지 말랍니다",
+    "summary": "서류 때문에 아버지가 두 번 전화했습니다. 동료들에게 알리고 자리를 비웠는데 돌아와 보니 개인 통화 이야기가 오가고 있었습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-13T08:08:23.412427+09:00",
-    "updatedAt": "2026-12-13T08:08:23.412427+09:00",
-    "url": "articles/2026/12/lunch-break-family-phone-call-and-workplace-rules/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/lunch-break-family-phone-call-and-workplace-rules/",
+    "topic": "work",
+    "thumbnail": "/images/list/lunch-break-family-phone-call-and-workplace-rules.webp"
   },
   {
     "id": "shared-office-snacks-and-leftover-cookie-comparison",
-    "title": "회사 과자를 가방에 챙긴 동료, 제가 먹다 남긴 한 개도 똑같다고 합니다",
-    "summary": "동료가 간식을 챙기다 지적받자, 작성자도 가져간다고 했습니다.",
+    "title": "회사 간식, 먹다 남긴 과자와 집에 챙겨 가는 과자가 같나요?",
+    "summary": "회사 과자를 가방에 넣던 동료가 지적을 받았습니다. 그러자 다른 직원도 먹다 남은 과자를 집에 가져간다고 했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-12T15:50:56.195788+09:00",
-    "updatedAt": "2026-12-12T15:50:56.195788+09:00",
-    "url": "articles/2026/12/shared-office-snacks-and-leftover-cookie-comparison/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/shared-office-snacks-and-leftover-cookie-comparison/",
+    "topic": "work",
+    "thumbnail": "/images/list/shared-office-snacks-and-leftover-cookie-comparison.webp"
   },
   {
     "id": "customers-tip-left-with-payment-and-boss-settlement",
-    "title": "손님이 제 팁이라며 남긴 2만 3천 원, 마감 때 사장님 주머니로 들어갔습니다",
+    "title": "손님이 직원에게 준 팁 2만 3천 원, 마감 때 사장님이 가져갔습니다",
     "summary": "손님은 거스름돈을 팁으로 받으라고 했지만, 작성자는 마감 정산에서 그 돈을 받지 못했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-12T15:50:55.195788+09:00",
-    "updatedAt": "2026-12-12T15:50:55.195788+09:00",
-    "url": "articles/2026/12/customers-tip-left-with-payment-and-boss-settlement/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/customers-tip-left-with-payment-and-boss-settlement/",
+    "topic": "service",
+    "thumbnail": "/images/list/customers-tip-left-with-payment-and-boss-settlement.webp"
   },
   {
     "id": "gifted-cafe-coffee-and-return-for-syrup",
-    "title": "손님이 사 온 커피에 시럽을 넣으러 갔더니, 직접 산 사람이 아니라 안 된답니다",
+    "title": "선물 받은 커피에 시럽 추가, 직접 산 사람만 가능하다고 합니다",
     "summary": "같은 카페의 커피와 영수증을 가져갔지만, 직접 구매하지 않았다며 시럽 이용을 제지당했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-12T15:50:54.195788+09:00",
-    "updatedAt": "2026-12-12T15:50:54.195788+09:00",
-    "url": "articles/2026/12/gifted-cafe-coffee-and-return-for-syrup/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/gifted-cafe-coffee-and-return-for-syrup/",
+    "topic": "service",
+    "thumbnail": "/images/list/gifted-cafe-coffee-and-return-for-syrup.webp"
   },
   {
     "id": "carpool-ends-after-monthly-bus-fare-offer",
-    "title": "퇴근길 카풀 동료가 버스비로 월 2만 3천 원을 제안해, 각자 다니기로 했습니다",
+    "title": "퇴근길 직장 동료 카풀비, 한 달 버스비 2만 3천 원이면 될까요?",
     "summary": "주 2회는 각자 퇴근하자고 하니, 동료가 버스비 기준의 차비를 제안했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-08T08:03:28.887720+09:00",
-    "updatedAt": "2026-12-08T08:03:28.887720+09:00",
-    "url": "articles/2026/12/carpool-ends-after-monthly-bus-fare-offer/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/carpool-ends-after-monthly-bus-fare-offer/",
+    "topic": "commute",
+    "thumbnail": "/images/list/carpool-ends-after-monthly-bus-fare-offer.webp"
   },
   {
     "id": "new-employees-packed-lunch-and-repeated-tasting-requests",
-    "title": "입사 석 달, 제 도시락 반찬을 매번 맛보자는 동료에게 거절해도 될까요?",
+    "title": "직장 동료가 점심마다 제 도시락 반찬을 맛보겠다고 합니다",
     "summary": "신입의 개인 도시락, 동료의 반복되는 시식 요청이 부담스럽습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-08T08:03:27.887720+09:00",
-    "updatedAt": "2026-12-08T08:03:27.887720+09:00",
-    "url": "articles/2026/12/new-employees-packed-lunch-and-repeated-tasting-requests/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/new-employees-packed-lunch-and-repeated-tasting-requests/",
+    "topic": "lunch",
+    "thumbnail": "/images/list/new-employees-packed-lunch-and-repeated-tasting-requests.webp"
   },
   {
     "id": "cheaper-bread-substitute-and-melted-pickup-ice-cream",
-    "title": "700원 차액과 녹은 아이스크림, 항의했더니 예민해졌다고 합니다",
+    "title": "픽업 주문 차액 700원과 녹은 아이스크림, 항의한 제가 예민한가요?",
     "summary": "대체 상품의 차액과 픽업 보관 문제, 동행인은 예민해졌다고 했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-08T08:03:26.887720+09:00",
-    "updatedAt": "2026-12-08T08:03:26.887720+09:00",
-    "url": "articles/2026/12/cheaper-bread-substitute-and-melted-pickup-ice-cream/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/cheaper-bread-substitute-and-melted-pickup-ice-cream/",
+    "topic": "service",
+    "thumbnail": "/images/list/cheaper-bread-substitute-and-melted-pickup-ice-cream.webp"
   },
   {
     "id": "upstairs-pet-noise-before-dawn-and-training-wait",
-    "title": "새벽마다 윗집 반려견 소리에 깨는데, 훈련 중이라는 답만 돌아옵니다",
+    "title": "윗집 반려견 층간소음이 석 달째, 훈련 중이라는데 더 기다릴까요?",
     "summary": "작성자는 당시 석 달째 소음이 이어졌다고 했습니다. 윗집은 매트와 훈련을 시도했지만 어렵다고 답했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-07T19:15:59.506068+09:00",
-    "updatedAt": "2026-12-07T19:15:59.506068+09:00",
-    "url": "articles/2026/12/upstairs-pet-noise-before-dawn-and-training-wait/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/upstairs-pet-noise-before-dawn-and-training-wait/",
+    "topic": "life",
+    "thumbnail": "/images/list/upstairs-pet-noise-before-dawn-and-training-wait.webp"
   },
   {
     "id": "servers-customer-tips-and-shared-snack-money",
-    "title": "손님에게 받은 팁으로 간식을 사왔는데, 지인이 준 용돈도 나누라고 합니다",
+    "title": "아르바이트 팁으로 간식을 샀더니 지인이 준 용돈도 나누자고 합니다",
     "summary": "호프집에서 일하는 작성자는 팁으로 간식을 샀습니다. 어머니 지인의 용돈까지 나누자는 말에는 생각이 달랐습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-07T19:15:58.506068+09:00",
-    "updatedAt": "2026-12-07T19:15:58.506068+09:00",
-    "url": "articles/2026/12/servers-customer-tips-and-shared-snack-money/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/servers-customer-tips-and-shared-snack-money/",
+    "topic": "service",
+    "thumbnail": "/images/list/servers-customer-tips-and-shared-snack-money.webp"
   },
   {
     "id": "returned-item-drinks-at-the-door-without-invitation",
-    "title": "물건 돌려주러 온 후배에게 집 앞에서 음료만 줬더니 서운하다고 합니다",
+    "title": "물건 돌려주러 온 후배, 집에 들이지 않고 음료만 줘서 서운하답니다",
     "summary": "혼자 사는 작성자는 집 안 초대가 불편했습니다. 후배는 잠깐 앉아 쉬게 할 줄 알았다고 했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-07T19:15:57.506068+09:00",
-    "updatedAt": "2026-12-07T19:15:57.506068+09:00",
-    "url": "articles/2026/12/returned-item-drinks-at-the-door-without-invitation/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/returned-item-drinks-at-the-door-without-invitation/",
+    "topic": "life",
+    "thumbnail": "/images/list/returned-item-drinks-at-the-door-without-invitation.webp"
   },
   {
     "id": "coworker-takes-two-eggs-and-noodle-portions",
-    "title": "셋이 먹는 계란후라이를 두 개 가져간 동료, 제게 식탐이 있냐고 합니다",
+    "title": "셋이 먹는 점심에 계란후라이 두 개 가져간 동료, 제가 식탐이 있대요",
     "summary": "점심을 함께 먹는 동료 셋. 계란후라이에 이어 소면도 한 사람이 두 몫을 가져가며 말이 오갔습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-06T08:01:31.046065+09:00",
-    "updatedAt": "2026-12-06T08:01:31.046065+09:00",
-    "url": "articles/2026/12/coworker-takes-two-eggs-and-noodle-portions/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/coworker-takes-two-eggs-and-noodle-portions/",
+    "topic": "lunch",
+    "thumbnail": "/images/list/coworker-takes-two-eggs-and-noodle-portions.webp"
   },
   {
     "id": "new-coworker-asks-unfamiliar-condolence-term",
-    "title": "신입이 빙부상 뜻을 물었는데, 동료는 어떻게 그걸 모르냐고 했습니다",
+    "title": "‘빙부상’ 뜻을 모르는 신입에게 상식이 부족하다고 한 동료",
     "summary": "낯선 단어를 설명해 주던 작성자. 다른 동료가 상식을 언급하자 신입은 사과했고 작성자가 말을 꺼냈습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-06T08:01:30.046065+09:00",
-    "updatedAt": "2026-12-06T08:01:30.046065+09:00",
-    "url": "articles/2026/12/new-coworker-asks-unfamiliar-condolence-term/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/new-coworker-asks-unfamiliar-condolence-term/",
+    "topic": "work",
+    "thumbnail": "/images/list/new-coworker-asks-unfamiliar-condolence-term.webp"
   },
   {
     "id": "business-trip-dinner-fund-absent-coworker-share",
-    "title": "피곤하다며 회식에 빠진 동료, 다음 날 자기 몫의 식사비를 달라고 합니다",
+    "title": "출장 중 회식에 불참한 동료, 자기 몫의 식비를 현금으로 달랍니다",
     "summary": "출장 중 부장이 남긴 저녁값. 불참한 동료는 현금을 요청했고, 작성자는 식사비로 모두 썼다고 답했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-06T08:01:29.046065+09:00",
-    "updatedAt": "2026-12-06T08:01:29.046065+09:00",
-    "url": "articles/2026/12/business-trip-dinner-fund-absent-coworker-share/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/business-trip-dinner-fund-absent-coworker-share/",
+    "topic": "work",
+    "thumbnail": "/images/list/business-trip-dinner-fund-absent-coworker-share.webp"
   },
   {
     "id": "overtime-taxi-sharing-detour-and-unpaid-fares",
-    "title": "야근 후 택시에 석 달 같이 탄 선배, 가는 길인데 돈을 줘야 하냐고 합니다",
+    "title": "야근 후 택시비 정산, 선배는 가는 길에 태워 주는데 돈을 받냐고 합니다",
     "summary": "선배 집 앞을 들르며 늘어난 택시비를 내온 작성자. 정산을 요청한 뒤에도 한 달분이 남았고, 다시 동승하자는 말을 들었습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-05T08:51:25.535532+09:00",
-    "updatedAt": "2026-12-05T08:51:25.535532+09:00",
-    "url": "articles/2026/12/overtime-taxi-sharing-detour-and-unpaid-fares/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/overtime-taxi-sharing-detour-and-unpaid-fares/",
+    "topic": "commute",
+    "thumbnail": "/images/list/overtime-taxi-sharing-detour-and-unpaid-fares.webp"
   },
   {
     "id": "new-employee-hesitates-over-mentors-shared-food",
-    "title": "사수가 먹던 수저로 음식을 나눠줍니다. 거절하면 눈치가 보여요",
+    "title": "직장 사수가 쓰던 수저로 음식을 나눠 줘요. 어떻게 거절하죠?",
     "summary": "첫 직장에서 사수와 한 팀으로 일하는 두 달 차 신입. 점심마다 음식을 받는 것이 불편해 식사를 피하기도 했다고 합니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-05T08:51:24.535532+09:00",
-    "updatedAt": "2026-12-05T08:51:24.535532+09:00",
-    "url": "articles/2026/12/new-employee-hesitates-over-mentors-shared-food/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/new-employee-hesitates-over-mentors-shared-food/",
+    "topic": "lunch",
+    "thumbnail": "/images/list/new-employee-hesitates-over-mentors-shared-food.webp"
   },
   {
     "id": "three-hours-earlier-finish-for-lower-monthly-pay",
-    "title": "퇴근을 세 시간 당기는 대신 월급 20만 원 삭감, 직원 20명 중 17명은 찬성했습니다",
+    "title": "퇴근 3시간 앞당기는 대신 월급 20만 원 삭감, 직원 20명 중 17명은 찬성",
     "summary": "오전 열 시부터 오후 일곱 시까지 일하던 회사의 새 제안. 작성자는 줄어드는 월급보다 일찍 퇴근하는 쪽이 좋다고 했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-05T08:51:23.535532+09:00",
-    "updatedAt": "2026-12-05T08:51:23.535532+09:00",
-    "url": "articles/2026/12/three-hours-earlier-finish-for-lower-monthly-pay/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/three-hours-earlier-finish-for-lower-monthly-pay/",
+    "topic": "work",
+    "thumbnail": "/images/list/three-hours-earlier-finish-for-lower-monthly-pay.webp"
   },
   {
     "id": "cafe-worker-asked-to-pick-payment-card",
-    "title": "손님들이 카드 한 장을 골라달래서 뽑았는데, 그 뒤로 올 때마다 제 탓을 합니다",
+    "title": "카페 손님들의 카드 뽑기, 커피값을 낸 손님이 매번 제 탓을 합니다",
     "summary": "누가 커피값을 낼지 직원에게 골라달라는 손님들. 선택된 카드의 주인은 이후에도 카페에 올 때마다 그 일을 언급했다고 합니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-04T08:04:51.085861+09:00",
-    "updatedAt": "2026-12-04T08:04:51.085861+09:00",
-    "url": "articles/2026/12/cafe-worker-asked-to-pick-payment-card/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/cafe-worker-asked-to-pick-payment-card/",
+    "topic": "service",
+    "thumbnail": "/images/list/cafe-worker-asked-to-pick-payment-card.webp"
   },
   {
     "id": "grocery-corn-for-grandmothers-chicken-misunderstanding",
-    "title": "마트에서 산 옥수수를 닭에게 줬다고 했더니, 사장님이 상처받으셨답니다",
+    "title": "마트 옥수수를 닭에게 줬다고 말씀드렸더니 사장님이 상처받으셨답니다",
     "summary": "할머니가 기르는 닭이 잘 먹어 옥수수를 다시 산 작성자. 직원의 질문에 용도를 답한 다음 날, 사장님이 불쾌해했다는 말을 들었습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-04T08:04:50.085861+09:00",
-    "updatedAt": "2026-12-04T08:04:50.085861+09:00",
-    "url": "articles/2026/12/grocery-corn-for-grandmothers-chicken-misunderstanding/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/grocery-corn-for-grandmothers-chicken-misunderstanding/",
+    "topic": "service",
+    "thumbnail": "/images/list/grocery-corn-for-grandmothers-chicken-misunderstanding.webp"
   },
   {
     "id": "noise-complaint-note-while-couple-away-at-work",
-    "title": "둘 다 출근한 시간에 발소리가 났다는데, 남편은 일단 사과하자고 합니다",
+    "title": "집을 비운 시간에 발소리가 났다는 층간소음 쪽지, 먼저 사과할까요?",
     "summary": "집을 비운 시간의 발소리를 지적한 아래층 쪽지. 작성자는 부재 사실부터 확인하자고 했지만, 남편은 음료수를 들고 찾아가자고 했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-12-04T08:04:49.085861+09:00",
-    "updatedAt": "2026-12-04T08:04:49.085861+09:00",
-    "url": "articles/2026/12/noise-complaint-note-while-couple-away-at-work/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/noise-complaint-note-while-couple-away-at-work/",
+    "topic": "life",
+    "thumbnail": "/images/list/noise-complaint-note-while-couple-away-at-work.webp"
   },
   {
     "id": "separate-calls-and-visits-to-husbands-relatives",
-    "title": "남편 통화 옆에서 인사했는데, 시어머니는 친척들에게 따로 연락하고 찾아가라고 합니다",
+    "title": "시댁 친척에게 안부 전화와 방문까지, 며느리가 먼저 해야 할까요?",
     "summary": "결혼 후 친척들에게 먼저 전화하고 방문하라는 말을 반복해서 들었다는 작성자. 남편은 흘려들으라고 했지만 부담은 남아 있었습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-12-03T08:05:04.212326+09:00",
-    "updatedAt": "2026-12-03T08:05:04.212326+09:00",
-    "url": "articles/2026/12/separate-calls-and-visits-to-husbands-relatives/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/separate-calls-and-visits-to-husbands-relatives/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/separate-calls-and-visits-to-husbands-relatives.webp"
   },
   {
     "id": "welcome-family-visits-and-quiet-time-at-home",
-    "title": "새언니는 정말 좋은 사람인데, 엄마와 저는 집에서 조용히 쉬고 싶습니다",
+    "title": "새언니가 자주 찾아와요. 엄마와 저도 집에서 조용히 쉬고 싶습니다",
     "summary": "자주 찾아와 식사와 외출을 함께하는 새언니. 작성자와 어머니는 고맙지만 쉬는 시간도 필요해, 상처 없이 말할 방법을 고민했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-12-03T08:05:03.212326+09:00",
-    "updatedAt": "2026-12-03T08:05:03.212326+09:00",
-    "url": "articles/2026/12/welcome-family-visits-and-quiet-time-at-home/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/welcome-family-visits-and-quiet-time-at-home/",
+    "topic": "family",
+    "thumbnail": "/images/list/welcome-family-visits-and-quiet-time-at-home.webp"
   },
   {
     "id": "newlywed-home-cleaning-do-it-yourself-or-company",
-    "title": "입주청소는 업체에 맡기고 싶은데, 예비 남편은 혼자 청소하겠다고 합니다",
+    "title": "신혼집 입주청소, 업체에 맡길까요? 예비 남편은 직접 하겠답니다",
     "summary": "예비부부가 기존에 가족이 살던 집에 들어가기로 했습니다. 남성은 시간을 들여 직접 청소하겠다고 했고, 여성은 업체에 맡기기를 원했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-12-03T08:05:02.212326+09:00",
-    "updatedAt": "2026-12-03T08:05:02.212326+09:00",
-    "url": "articles/2026/12/newlywed-home-cleaning-do-it-yourself-or-company/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/newlywed-home-cleaning-do-it-yourself-or-company/",
+    "topic": "couples",
+    "thumbnail": "/images/list/newlywed-home-cleaning-do-it-yourself-or-company.webp"
   },
   {
     "id": "birthday-seaweed-soup-and-shared-table-setting",
-    "title": "제 생일 미역국에만 고기가 없었습니다. 음식 때문에 서운한 제가 예민한 걸까요?",
+    "title": "생일상에 오른 제 미역국에만 고기가 없었어요. 서운하면 예민한가요?",
     "summary": "생일 식사를 함께한 작성자는 자기 미역국에만 고기가 없었다고 했습니다. 평소 식탁 배치도 떠올랐지만 남편의 설명은 달랐습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-12-02T19:33:07.353438+09:00",
-    "updatedAt": "2026-12-02T19:33:07.353438+09:00",
-    "url": "articles/2026/12/birthday-seaweed-soup-and-shared-table-setting/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/birthday-seaweed-soup-and-shared-table-setting/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/birthday-seaweed-soup-and-shared-table-setting.webp"
   },
   {
     "id": "twenty-year-friends-unable-to-attend-wedding",
-    "title": "제가 다 찾아갔던 친구들의 결혼식, 제 결혼식에는 세 명 모두 못 온다고 합니다",
+    "title": "친구들 결혼식엔 다 갔는데, 제 결혼식엔 세 명 다 못 온답니다",
     "summary": "20년 가까이 지낸 친구 세 명이 결혼식 한 달 전 불참을 알렸습니다. 작성자는 자신이 먼 길을 갔던 일들을 떠올리며 관계를 고민했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-12-02T19:33:06.353438+09:00",
-    "updatedAt": "2026-12-02T19:33:06.353438+09:00",
-    "url": "articles/2026/12/twenty-year-friends-unable-to-attend-wedding/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/twenty-year-friends-unable-to-attend-wedding/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/twenty-year-friends-unable-to-attend-wedding.webp"
   },
   {
     "id": "family-event-planning-and-birthday-soup-call",
-    "title": "남편 생일 준비까지 제가 먼저 연락해야 하나요? 가족 행사 때마다 같은 말로 다툽니다",
+    "title": "남편 생일상 준비, 시어머니와 시누이에게 제가 먼저 연락해야 하나요?",
     "summary": "남편은 아내가 시어머니와 시누이에게 먼저 연락해 행사 준비를 상의하길 원했습니다. 남편 생일상을 준비하다 미역국 이야기가 나왔습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-12-02T19:33:05.353438+09:00",
-    "updatedAt": "2026-12-02T19:33:05.353438+09:00",
-    "url": "articles/2026/12/family-event-planning-and-birthday-soup-call/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/12/family-event-planning-and-birthday-soup-call/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/family-event-planning-and-birthday-soup-call.webp"
   },
   {
     "id": "retirement-hometown-move-parents-different-plans",
-    "title": "아버지는 은퇴 후 고향에서 함께 살자는데, 어머니는 갈 생각이 없다고 합니다",
+    "title": "은퇴 후 할머니와 함께 살자는 아버지, 어머니는 이사를 원치 않으세요",
     "summary": "홀로 사는 할머니를 걱정하는 아버지와 친척들이 모여 사는 마을로 이주하기를 원치 않는 어머니. 자녀가 전한 양쪽의 이야기입니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-30T07:58:01.707308+09:00",
-    "updatedAt": "2026-11-30T07:58:01.707308+09:00",
-    "url": "articles/2026/11/retirement-hometown-move-parents-different-plans/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/retirement-hometown-move-parents-different-plans/",
+    "topic": "family",
+    "thumbnail": "/images/list/retirement-hometown-move-parents-different-plans.webp"
   },
   {
     "id": "inlaw-visit-handbag-and-unopened-cosmetics",
-    "title": "집을 비운 사이 제 가방과 새 화장품을 썼다는데, 가족이면 이해해야 할까요?",
+    "title": "제가 없는 신혼집에서 시댁 식구가 제 가방과 새 화장품을 썼습니다",
     "summary": "시어머니와 시누이의 방문에 동의했던 작성자. 귀가 후 없어진 가방과 개봉된 화장품을 발견하고 남편에게 물었습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-30T07:58:00.707308+09:00",
-    "updatedAt": "2026-11-30T07:58:00.707308+09:00",
-    "url": "articles/2026/11/inlaw-visit-handbag-and-unopened-cosmetics/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/inlaw-visit-handbag-and-unopened-cosmetics/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/inlaw-visit-handbag-and-unopened-cosmetics.webp"
   },
   {
     "id": "wedding-parent-seat-aunt-who-raised-bride",
-    "title": "저를 키워 준 고모를 혼주석에 모시고 싶은데, 다른 어른들은 생각이 다릅니다",
+    "title": "결혼식 혼주석에 저를 키워 준 고모를 모시고 싶습니다",
     "summary": "결혼을 앞둔 작성자는 자신을 키운 고모를 떠올렸습니다. 아버지는 동반자나 큰어머니를 모시자는 주변 의견을 전했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-30T07:57:59.707308+09:00",
-    "updatedAt": "2026-11-30T07:57:59.707308+09:00",
-    "url": "articles/2026/11/wedding-parent-seat-aunt-who-raised-bride/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/wedding-parent-seat-aunt-who-raised-bride/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/wedding-parent-seat-aunt-who-raised-bride.webp"
   },
   {
     "id": "newlywed-home-support-budget-and-broken-engagement",
-    "title": "부모님이 신혼집에 2억 원을 보태준다는데, 집 문제로 다투다 파혼했습니다",
+    "title": "부모님이 신혼집에 2억 원을 보태기로 했지만 집 문제로 파혼했습니다",
     "summary": "신혼집 위치와 결혼 준비 비용을 두고 생각이 달랐던 두 사람. 지원금에 관한 대화와 상견례 연기 요청 뒤 작성자는 파혼을 알렸습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-28T11:08:14.985909+09:00",
-    "updatedAt": "2026-11-28T11:08:14.985909+09:00",
-    "url": "articles/2026/11/newlywed-home-support-budget-and-broken-engagement/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/newlywed-home-support-budget-and-broken-engagement/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/newlywed-home-support-budget-and-broken-engagement.webp"
   },
   {
     "id": "first-holiday-promised-parents-dinner-return",
-    "title": "친정에서 저녁을 기다리는데, 시댁 친척집에서 자고 가자고 했습니다",
+    "title": "결혼 후 첫 명절, 친정에서 기다리는데 시댁 친척 집에서 자고 가랍니다",
     "summary": "결혼 후 첫 명절, 잠깐 인사만 하려던 방문이 숙박 제안으로 이어졌습니다. 기다리던 친정아버지가 사위에게 전화했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-28T11:08:13.985909+09:00",
-    "updatedAt": "2026-11-28T11:08:13.985909+09:00",
-    "url": "articles/2026/11/first-holiday-promised-parents-dinner-return/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/first-holiday-promised-parents-dinner-return/",
+    "topic": "holidays",
+    "thumbnail": "/images/list/first-holiday-promised-parents-dinner-return.webp"
   },
   {
     "id": "six-day-holiday-inlaw-trip-and-parents-visit",
-    "title": "6일 연휴에 시댁 여행까지 가자는 남편, 친정은 나눠 방문하면 된다고 합니다",
+    "title": "명절 연휴 6일, 시댁 여행을 위해 친정 방문을 나눠야 할까요?",
     "summary": "오랜만에 고향에서 보내는 명절. 남편은 차례와 친정 방문 사이에 시댁 가족여행을 넣자고 했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-28T11:08:12.985909+09:00",
-    "updatedAt": "2026-11-28T11:08:12.985909+09:00",
-    "url": "articles/2026/11/six-day-holiday-inlaw-trip-and-parents-visit/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/six-day-holiday-inlaw-trip-and-parents-visit/",
+    "topic": "holidays",
+    "thumbnail": "/images/list/six-day-holiday-inlaw-trip-and-parents-visit.webp"
   },
   {
     "id": "father-new-partner-and-adult-son-objection",
-    "title": "홀로 지내던 시아버지가 동반자를 만났는데, 남편은 받아들이지 못합니다",
+    "title": "홀로 지내던 시아버지의 새 동반자, 남편은 함께 사는 걸 반대합니다",
     "summary": "아버지의 새 동반자를 만난 누나와 아내는 함께 사는 선택을 지지했지만, 아들은 반대하고 있다고 합니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-27T21:14:33.327443+09:00",
-    "updatedAt": "2026-11-27T21:14:33.327443+09:00",
-    "url": "articles/2026/11/father-new-partner-and-adult-son-objection/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/father-new-partner-and-adult-son-objection/",
+    "topic": "family",
+    "thumbnail": "/images/list/father-new-partner-and-adult-son-objection.webp"
   },
   {
     "id": "mother-daughter-trip-and-inlaws-visit-frequency",
-    "title": "엄마와 강원도 여행을 다녀왔는데, 시어머니가 서운하다고 하셨습니다",
+    "title": "친정엄마와 강원도 여행을 다녀왔더니 시어머니가 서운하다고 하셨습니다",
     "summary": "시댁 방문 횟수를 줄인 뒤 오랜만에 만난 식사 자리에서 친정엄마와 다녀온 여행 이야기가 나왔습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-27T21:14:32.327443+09:00",
-    "updatedAt": "2026-11-27T21:14:32.327443+09:00",
-    "url": "articles/2026/11/mother-daughter-trip-and-inlaws-visit-frequency/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/mother-daughter-trip-and-inlaws-visit-frequency/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/mother-daughter-trip-and-inlaws-visit-frequency.webp"
   },
   {
     "id": "frequent-family-meals-and-weekend-plans",
-    "title": "2주마다 식사하자는 시부모님, 남편에게 모든 부탁을 받아들이진 말자고 했습니다",
+    "title": "시댁 방문 주기, 2주마다 식사하자는 시부모님께 간격을 늘리자고 했어요",
     "summary": "격주 토요일에도 일하는 남편과 양가 식사를 이어가던 작성자. 만나는 간격을 늘리자 시부모님이 서운함을 전했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-27T21:14:31.327443+09:00",
-    "updatedAt": "2026-11-27T21:14:31.327443+09:00",
-    "url": "articles/2026/11/frequent-family-meals-and-weekend-plans/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/frequent-family-meals-and-weekend-plans/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/frequent-family-meals-and-weekend-plans.webp"
   },
   {
     "id": "own-family-events-and-kimchi-making",
-    "title": "양가 행사가 겹쳐 각자 가기로 했는데, 시댁은 함께 오라고 합니다",
+    "title": "양가 행사와 김장이 겹쳐 각자 가기로 했는데 시댁은 함께 오랍니다",
     "summary": "부부가 겹치는 집안 행사와 김장을 각자 다녀오기로 했습니다. 시댁은 며느리도 같은 식구라며 참석을 요구했고, 남편이 중간에서 설명해도 연락이 이어졌다고 합니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-26T19:53:42.688322+09:00",
-    "updatedAt": "2026-11-26T19:53:42.688322+09:00",
-    "url": "articles/2026/11/own-family-events-and-kimchi-making/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/own-family-events-and-kimchi-making/",
+    "topic": "holidays",
+    "thumbnail": "/images/list/own-family-events-and-kimchi-making.webp"
   },
   {
     "id": "lunar-birthday-before-new-year-change-request",
-    "title": "설 직전인 아버지 생신, 시댁에서 양력으로 바꾸자고 합니다",
+    "title": "설 직전 친정아버지 생신, 시댁에서 양력으로 바꾸자고 합니다",
     "summary": "결혼 후 첫 설에 시부모님이 친정아버지 생신을 양력으로 바꾸자고 했습니다. 방문 순서가 고민될 수 있다는 설명 뒤로 같은 질문이 일 년 동안 이어졌다고 합니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-26T19:53:41.688322+09:00",
-    "updatedAt": "2026-11-26T19:53:41.688322+09:00",
-    "url": "articles/2026/11/lunar-birthday-before-new-year-change-request/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/lunar-birthday-before-new-year-change-request/",
+    "topic": "holidays",
+    "thumbnail": "/images/list/lunar-birthday-before-new-year-change-request.webp"
   },
   {
     "id": "cousin-wedding-close-friend-separate-attendance",
-    "title": "남편 사촌과 친한 지인의 결혼식이 겹쳤습니다. 부부가 따로 가면 안 되나요?",
+    "title": "남편 사촌과 제 지인의 결혼식이 겹쳤어요. 부부가 따로 가면 안 되나요?",
     "summary": "남편은 사촌 결혼식에, 아내는 친한 지인의 결혼식에 가자는 제안을 두고 다퉜습니다. 남편은 가족 행사에 부부가 함께 참석해야 한다고 말했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-26T19:53:40.688322+09:00",
-    "updatedAt": "2026-11-26T19:53:40.688322+09:00",
-    "url": "articles/2026/11/cousin-wedding-close-friend-separate-attendance/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/cousin-wedding-close-friend-separate-attendance/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/cousin-wedding-close-friend-separate-attendance.webp"
   },
   {
     "id": "old-wedding-album-former-girlfriend-apology",
-    "title": "집들이에서 본 남편의 전 여자친구 사진, 사과 문제로 다시 다퉜습니다",
+    "title": "집들이에서 나온 남편의 전 여자친구 사진, 사과 문제로 다시 다퉜습니다",
     "summary": "시누이의 옛 결혼 앨범을 함께 보다가 남편의 전 여자친구 이야기가 나왔습니다. 작성자가 맞받아친 뒤 가족들 사이에는 사과를 둘러싼 대화가 이어졌습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-25T08:03:31.925396+09:00",
-    "updatedAt": "2026-11-25T08:03:31.925396+09:00",
-    "url": "articles/2026/11/old-wedding-album-former-girlfriend-apology/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/old-wedding-album-former-girlfriend-apology/",
+    "topic": "couples",
+    "thumbnail": "/images/list/old-wedding-album-former-girlfriend-apology.webp"
   },
   {
     "id": "longtime-friend-sister-in-law-same-wedding-day",
-    "title": "25년 친구와 시누이 결혼식이 겹쳤어요. 먼저 한 약속은 어떻게 하죠?",
+    "title": "25년 지기 친구와 시누이 결혼식이 겹쳤어요. 어느 쪽에 가야 할까요?",
     "summary": "축사와 가방을 맡기로 한 오랜 친구의 결혼식 날에 시누이도 예식장을 가계약했습니다. 두 예식은 30분 차이고 거리가 멀어 모두 참석하기 어렵다고 합니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-25T08:03:30.925396+09:00",
-    "updatedAt": "2026-11-25T08:03:30.925396+09:00",
-    "url": "articles/2026/11/longtime-friend-sister-in-law-same-wedding-day/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/longtime-friend-sister-in-law-same-wedding-day/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/longtime-friend-sister-in-law-same-wedding-day.webp"
   },
   {
     "id": "friend-wants-newlywed-husband-introduction",
-    "title": "결혼한 지 반년, 동창이 남편을 소개하지 않는다며 서운하대요",
+    "title": "결혼한 지 반년, 가끔 보는 동창이 남편을 소개하지 않아 서운하대요",
     "summary": "일 년에 한두 번 만나는 친구가 남편과 함께 만나는 자리를 원했습니다. 작성자는 낯을 가리는 남편까지 따로 불러야 하는지 고민했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-25T08:03:29.925396+09:00",
-    "updatedAt": "2026-11-25T08:03:29.925396+09:00",
-    "url": "articles/2026/11/friend-wants-newlywed-husband-introduction/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/friend-wants-newlywed-husband-introduction/",
+    "topic": "life",
+    "thumbnail": "/images/list/friend-wants-newlywed-husband-introduction.webp"
   },
   {
     "id": "three-year-inlaw-visit-dishes",
-    "title": "3년 만에 간 시아버지 생신상, 남편은 설거지를 안 해서 서운하답니다",
+    "title": "3년 만에 간 시아버지 생신상, 설거지를 안 했다고 남편이 서운하답니다",
     "summary": "시댁과 연락을 끊고 지내던 작성자가 남편의 부탁으로 생신 식사에 갔습니다. 귀가 뒤 남편은 어머니가 상을 차렸으니 설거지는 했어야 한다고 말했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-24T08:04:44.864647+09:00",
-    "updatedAt": "2026-11-24T08:04:44.864647+09:00",
-    "url": "articles/2026/11/three-year-inlaw-visit-dishes/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/three-year-inlaw-visit-dishes/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/three-year-inlaw-visit-dishes.webp"
   },
   {
     "id": "eight-year-friend-wedding-invitation",
-    "title": "8년간 약속에 빠진 친구의 청첩장, 밥을 얻어먹었으니 가야 할까요?",
+    "title": "8년간 모임에 안 온 친구의 청첩장, 밥을 얻어먹었으니 결혼식에 가야 할까요?",
     "summary": "모임에 늘 불참하던 친구가 결혼을 앞두고 식사를 샀습니다. 작성자는 축의금만 보내고 싶은데, 식사 대접을 받은 만큼 참석해야 하는지 고민했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-24T08:04:43.864647+09:00",
-    "updatedAt": "2026-11-24T08:04:43.864647+09:00",
-    "url": "articles/2026/11/eight-year-friend-wedding-invitation/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/eight-year-friend-wedding-invitation/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/eight-year-friend-wedding-invitation.webp"
   },
   {
     "id": "birthday-call-after-shoe-gift",
-    "title": "생신 선물은 미리 드렸는데, 전날 연락이 없었다며 전화가 왔습니다",
+    "title": "시어머니 생신 선물과 식사를 미리 챙겼는데 전날 연락이 없다고 하셨어요",
     "summary": "각자 부모님을 챙기기로 한 신혼부부. 시어머니 생신을 앞두고 선물과 식사를 했지만, 생신 전날 서운하다는 전화를 받았습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-24T08:04:42.864647+09:00",
-    "updatedAt": "2026-11-24T08:04:42.864647+09:00",
-    "url": "articles/2026/11/birthday-call-after-shoe-gift/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/birthday-call-after-shoe-gift/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/birthday-call-after-shoe-gift.webp"
   },
   {
     "id": "chuseok-next-day-family-trip",
-    "title": "추석 다음 날 친정 여행, 시댁에는 당일에 말했어요",
+    "title": "추석 다음 날 친정 여행, 시댁에 명절 당일 알린 게 늦었을까요?",
     "summary": "남편과 한 달 전에 정한 친정 여행을 추석 당일 시댁에 알리면서 다음 날 일정이 문제가 됐습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-22T08:07:20.413179+09:00",
-    "updatedAt": "2026-11-22T08:07:20.413179+09:00",
-    "url": "articles/2026/11/chuseok-next-day-family-trip/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/chuseok-next-day-family-trip/",
+    "topic": "holidays",
+    "thumbnail": "/images/list/chuseok-next-day-family-trip.webp"
   },
   {
     "id": "inlaw-visits-holidays-only",
-    "title": "한 달에 두 번 보던 시댁, 이제 설과 추석에만 오라네요",
+    "title": "한 달에 두 번 가던 시댁, 이제 설과 추석에만 오라고 하십니다",
     "summary": "시댁 식사가 잦아 남편과 다툰 뒤, 시어머니가 명절 외의 방문은 알아서 정하라고 했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-22T08:07:19.413179+09:00",
-    "updatedAt": "2026-11-22T08:07:19.413179+09:00",
-    "url": "articles/2026/11/inlaw-visits-holidays-only/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/inlaw-visits-holidays-only/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/inlaw-visits-holidays-only.webp"
   },
   {
     "id": "holiday-allowance-gift-disagreement",
-    "title": "명절 용돈 10만 원과 선물, 남편은 제가 오해한 거래요",
+    "title": "시댁 명절 용돈 10만 원과 선물, 다른 며느리의 용돈 이야기를 들었어요",
     "summary": "시어머니에게 용돈과 영양제, 직접 부친 전을 가져간 뒤 다른 며느리가 건넨 용돈 이야기를 들었습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-22T08:07:18.413179+09:00",
-    "updatedAt": "2026-11-22T08:07:18.413179+09:00",
-    "url": "articles/2026/11/holiday-allowance-gift-disagreement/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/holiday-allowance-gift-disagreement/",
+    "topic": "holidays",
+    "thumbnail": "/images/list/holiday-allowance-gift-disagreement.webp"
   },
   {
     "id": "bouquet-favor-missing-invitation",
-    "title": "부케를 부탁한 친구, 청첩장 약속 뒤 연락이 없었습니다",
+    "title": "부케를 받기로 했는데 청첩장 약속 날엔 친구에게 연락이 없었습니다",
     "summary": "고향 친구에게 결혼식 일을 도와주기로 했습니다. 청첩장을 받기로 한 휴가에는 연락이 없었고, 돌아온 뒤에야 친구가 예식 당일 오전부터 와줄 수 있느냐고 물었습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-20T08:08:09.499174+09:00",
-    "updatedAt": "2026-11-20T08:08:09.499174+09:00",
-    "url": "articles/2026/11/bouquet-favor-missing-invitation/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/bouquet-favor-missing-invitation/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/bouquet-favor-missing-invitation.webp"
   },
   {
     "id": "deleted-message-mothers-nickname",
@@ -473,143 +577,175 @@
     "summary": "친정어머니가 특산물을 보낸 뒤, 시어머니에게서 낯선 별명이 적힌 메시지가 왔다가 사라졌습니다. 작성자와 남편은 그 메시지를 두고 다른 말을 했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-20T08:08:08.499174+09:00",
-    "updatedAt": "2026-11-20T08:08:08.499174+09:00",
-    "url": "articles/2026/11/deleted-message-mothers-nickname/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/deleted-message-mothers-nickname/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/deleted-message-mothers-nickname.webp"
   },
   {
     "id": "brother-late-family-weddings",
-    "title": "제 결혼식에 늦은 오빠, 친척 결혼식에도 늦었습니다",
+    "title": "제 결혼식에 늦었던 오빠, 친척 결혼식에도 늦었습니다",
     "summary": "오빠 결혼식 때 부모님을 챙겼던 동생은 자신의 예식 날 오빠가 아버지를 모시고 늦게 도착했다고 합니다. 가까운 친척의 결혼식에서도 비슷한 일이 있었습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-20T08:08:07.499174+09:00",
-    "updatedAt": "2026-11-20T08:08:07.499174+09:00",
-    "url": "articles/2026/11/brother-late-family-weddings/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/brother-late-family-weddings/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/brother-late-family-weddings.webp"
   },
   {
     "id": "newlywed-home-frequent-inlaw-visits",
-    "title": "신혼집에 하루 몇 번씩 오는 시어머니, 남편은 집값 도움을 받았으니 참으라고 했습니다",
+    "title": "하루에도 몇 번씩 신혼집에 오는 시어머니, 집값을 도와주셨으니 참으랍니다",
     "summary": "시댁의 도움으로 마련한 신혼집에 시어머니가 하루에도 몇 번씩 왔습니다. 맞벌이 부부가 집값을 갚아나가는 동안에도 방문이 계속됐다고 합니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-19T08:07:18.319025+09:00",
-    "updatedAt": "2026-11-19T08:07:18.319025+09:00",
-    "url": "articles/2026/11/newlywed-home-frequent-inlaw-visits/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/newlywed-home-frequent-inlaw-visits/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/newlywed-home-frequent-inlaw-visits.webp"
   },
   {
     "id": "laundry-basket-missing-socks",
-    "title": "빨래통 뒤로 넘어간 양말, 부부는 누가 주워야 하는지로 다퉜습니다",
+    "title": "부부 빨래 분담, 빨래통 뒤로 떨어진 남편 양말은 누가 주워야 할까요?",
     "summary": "빨래를 맡은 아내는 남편에게 양말을 통 안에 넣어 달라고 여러 번 부탁했습니다. 짝을 찾지 못한 남편은 통 뒤에 떨어진 양말도 주워서 빨면 되는 일이라고 했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-19T08:07:17.319025+09:00",
-    "updatedAt": "2026-11-19T08:07:17.319025+09:00",
-    "url": "articles/2026/11/laundry-basket-missing-socks/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/laundry-basket-missing-socks/",
+    "topic": "couples",
+    "thumbnail": "/images/list/laundry-basket-missing-socks.webp"
   },
   {
     "id": "wedding-last-minute-friend-absence",
-    "title": "결혼식 30분 전 못 온다는 문자를 보낸 친구, 이번엔 제게 결혼한다고 연락했습니다",
+    "title": "제 결혼식 30분 전에 불참을 알린 친구, 이번엔 본인이 결혼한답니다",
     "summary": "하객이 49명으로 제한된 결혼식에 20년 지기 친구를 초대했습니다. 그날 오지 못한 이유를 듣지 못한 채 시간이 흘렀고, 이번에는 친구에게 결혼 소식이 왔습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-19T08:07:16.319025+09:00",
-    "updatedAt": "2026-11-19T08:07:16.319025+09:00",
-    "url": "articles/2026/11/wedding-last-minute-friend-absence/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/wedding-last-minute-friend-absence/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/wedding-last-minute-friend-absence.webp"
   },
   {
     "id": "parents-trip-mother-in-law-disappointment",
-    "title": "친정부모님과 가는 여행에, 시어머니는 가족처럼 느껴지지 않는다고 했습니다",
+    "title": "친정부모님과 매년 여행을 가는데 시어머니는 가족 같지 않다고 하십니다",
     "summary": "매년 친정부모님과 여행하던 작성자. 서울에 오려던 시어머니와 일정이 겹치면서, 시댁과의 여행 이야기도 나왔습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-18T08:00:01.143002+09:00",
-    "updatedAt": "2026-11-18T08:00:01.143002+09:00",
-    "url": "articles/2026/11/parents-trip-mother-in-law-disappointment/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/parents-trip-mother-in-law-disappointment/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/parents-trip-mother-in-law-disappointment.webp"
   },
   {
     "id": "mother-near-seventy-new-relationship",
-    "title": "칠순을 앞둔 엄마의 연애, 동생과 시어머니는 다른 반응을 보였습니다",
+    "title": "칠순을 앞둔 엄마의 연애, 동생과 시어머니는 반응이 달랐습니다",
     "summary": "혼자 지내던 어머니가 만나는 사람이 있다고 알렸습니다. 작성자는 처음엔 당황했지만, 어머니의 달라진 모습을 보며 그분과 식사하기로 했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-18T08:00:00.143002+09:00",
-    "updatedAt": "2026-11-18T08:00:00.143002+09:00",
-    "url": "articles/2026/11/mother-near-seventy-new-relationship/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/mother-near-seventy-new-relationship/",
+    "topic": "family",
+    "thumbnail": "/images/list/mother-near-seventy-new-relationship.webp"
   },
   {
     "id": "inlaws-check-in-call-dispute",
-    "title": "아내에게 안부전화를 부탁한 뒤, 양가 부모님을 챙기는 문제로 다퉜습니다",
+    "title": "아내에게 시부모님 안부 전화를 부탁했다가 처가 여행까지 취소하겠다고 했습니다",
     "summary": "처가 근처에 살며 자주 식사하던 남편은 아내에게 시부모님께도 가끔 연락해 달라고 했습니다. 말다툼 뒤 그는 예정된 처가 여행을 취소하겠다고 했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-18T07:59:59.143002+09:00",
-    "updatedAt": "2026-11-18T07:59:59.143002+09:00",
-    "url": "articles/2026/11/inlaws-check-in-call-dispute/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/inlaws-check-in-call-dispute/",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/inlaws-check-in-call-dispute.webp"
   },
   {
     "id": "former-future-sister-in-law-advice",
-    "title": "파혼한 전 예비형수의 조언, 결혼 전 무엇을 더 확인해야 할까요?",
+    "title": "파혼한 전 예비형수의 조언, 결혼 전에 무엇을 더 확인해야 할까요?",
     "summary": "결혼을 준비하던 작성자는 우연히 만난 전 예비형수에게 주변을 잘 살펴보라는 말을 들었습니다. 이후 남자친구에게 처음 듣는 가족 이야기도 알게 됐습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-17T08:03:36.009467+09:00",
-    "updatedAt": "2026-11-17T08:03:36.009467+09:00",
-    "url": "articles/2026/11/former-future-sister-in-law-advice/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/former-future-sister-in-law-advice/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/former-future-sister-in-law-advice.webp"
   },
   {
     "id": "empty-fridge-couple-meals",
-    "title": "부부가 합의해 배달과 밀키트로 먹는데, 시어머니는 한숨을 쉬었습니다",
+    "title": "맞벌이 부부가 배달과 밀키트로 식사를 해결하자 시어머니가 한숨을 쉬셨어요",
     "summary": "요리를 거의 하지 않는 맞벌이 부부. 시어머니가 냉장고를 열어 본 뒤 아직 태어나지 않은 아이의 식사까지 언급하면서 대화가 이어졌습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-17T08:03:35.009467+09:00",
-    "updatedAt": "2026-11-17T08:03:35.009467+09:00",
-    "url": "articles/2026/11/empty-fridge-couple-meals/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/empty-fridge-couple-meals/",
+    "topic": "couples",
+    "thumbnail": "/images/list/empty-fridge-couple-meals.webp"
   },
   {
     "id": "parents-eightieth-birthday-dispute",
-    "title": "시댁에서 못 한 팔순잔치, 친정에서도 하지 말아야 할까요?",
+    "title": "시댁에서 못 한 팔순잔치, 친정부모님도 열어 드리면 안 될까요?",
     "summary": "친정부모님의 팔순을 준비하던 작성자는 시어머니와 시누이의 반대를 들었습니다. 시부모님은 건강 문제로 잔치를 치르지 못했던 상황입니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-17T08:03:34.009467+09:00",
-    "updatedAt": "2026-11-17T08:03:34.009467+09:00",
-    "url": "articles/2026/11/parents-eightieth-birthday-dispute/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/parents-eightieth-birthday-dispute/",
+    "topic": "holidays",
+    "thumbnail": "/images/list/parents-eightieth-birthday-dispute.webp"
   },
   {
     "id": "first-commute-older-car",
-    "title": "오래 쉬었던 운전, 뜻밖에 생긴 차로 출퇴근해도 될까요?",
+    "title": "장롱면허인데 오래된 차가 생겼어요. 운전 연수 받고 출퇴근해도 될까요?",
     "summary": "운전대를 놓은 지 오래된 작성자에게 오래된 차가 생겼습니다. 연수와 준비 비용을 고민하던 그는 운전을 시작하기로 했습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-11-13T08:03:40+09:00",
-    "updatedAt": "2026-11-13T08:03:40+09:00",
-    "url": "articles/2026/11/first-commute-older-car/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/first-commute-older-car/",
+    "topic": "commute",
+    "thumbnail": "/images/list/first-commute-older-car.webp"
   },
   {
     "id": "housework-one-week-couple",
-    "title": "집에서 쉰다는 남편의 말에 집안일을 일주일 멈췄습니다",
+    "title": "집에서 쉰다는 남편의 말에 일주일간 제 밥과 빨래만 챙겼습니다",
     "summary": "남편의 통화 내용을 들은 아내는 일주일간 자신의 밥과 빨래만 챙겼습니다. 며칠 뒤 남편이 먼저 집안일을 하기 시작했습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-12T08:01:19+09:00",
-    "updatedAt": "2026-11-12T08:01:19+09:00",
-    "url": "articles/2026/11/housework-one-week-couple/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/housework-one-week-couple/",
+    "topic": "couples",
+    "thumbnail": "/images/list/housework-one-week-couple.webp"
   },
   {
     "id": "last-day-work-revision",
-    "title": "퇴사 다음 날, 팀장은 떠난 직원에게 자료 수정을 부탁하라고 했습니다",
+    "title": "퇴사 다음 날 업무 연락, 인수인계가 끝난 직원에게 수정을 부탁해도 될까요?",
     "summary": "인수인계를 마친 직원이 마지막 근무일에 추가 업무를 맡았습니다. 다음 날 수정할 부분을 발견한 팀장과 남은 팀원의 의견은 달랐습니다.",
     "category": "일상·고민",
     "publishedAt": "2026-11-11T09:56:45+09:00",
-    "updatedAt": "2026-11-11T09:56:45+09:00",
-    "url": "articles/2026/11/last-day-work-revision/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/last-day-work-revision/",
+    "topic": "work",
+    "thumbnail": "/images/list/last-day-work-revision.webp"
   },
   {
     "id": "wedding-photo-friend-invitation",
-    "title": "친구가 웨딩 촬영에 와달라는데, 어디까지 도와주는 게 좋을까요?",
+    "title": "친구 웨딩 촬영에 동행해 달라는데 어디까지 도와줘야 할까요?",
     "summary": "친구들 중 처음 결혼하는 친구가 촬영에 함께해 달라고 부탁했습니다. 같이 사진도 찍고 도와달라는 말에, 참석할지 고민이 시작됐습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-10T06:05:03+09:00",
-    "updatedAt": "2026-11-10T06:05:03+09:00",
-    "url": "articles/2026/11/wedding-photo-friend-invitation/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/wedding-photo-friend-invitation/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/wedding-photo-friend-invitation.webp"
   },
   {
     "id": "shellfish-allergy-first-meeting",
-    "title": "첫인사 전에 알레르기 얘기해 달랬더니, 예비 남편은 무례하다고 했습니다",
+    "title": "예비 시댁 첫인사 전 갑각류 알레르기를 알려 달라는 부탁이 무례한가요?",
     "summary": "예비 시댁에 정식으로 인사하기 전, 못 먹는 음식이 있다고 알려달라는 부탁이 결혼을 다시 생각하게 만든 사연입니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-09T09:55:51+09:00",
-    "updatedAt": "2026-11-09T15:05:28+09:00",
-    "url": "articles/2026/11/shellfish-allergy-first-meeting/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/shellfish-allergy-first-meeting/",
+    "topic": "wedding",
+    "thumbnail": "/images/list/shellfish-allergy-first-meeting.webp"
   },
   {
     "id": "postpartum-parental-leave-story",
@@ -617,94 +753,81 @@
     "summary": "첫아이에게 아직 애틋한 마음이 들지 않아 자책하던 엄마. 시어머니의 말에 더 위축됐던 그는 아이가 처음 소리 내 웃던 날 눈물이 났다고 합니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-11-05T00:16:26+09:00",
-    "updatedAt": "2026-11-05T00:55:36+09:00",
-    "url": "articles/2026/11/postpartum-parental-leave-story/"
+    "updatedAt": "2026-12-14T22:52:35+09:00",
+    "url": "articles/2026/11/postpartum-parental-leave-story/",
+    "topic": "couples",
+    "thumbnail": "/images/list/postpartum-parental-leave-story.webp"
   },
   {
     "id": "girlfriend-family-airport-pickup-debate",
-    "title": "여자친구 가족 공항 픽업, 차 있는 남친이 두 번 왕복해야 할까요?",
+    "title": "여자친구 가족 공항 픽업, 남자친구가 차로 두 번 왕복해야 할까요?",
     "summary": "여자친구 가족의 해외여행을 앞두고 자신의 차로 공항을 두 번 왕복해달라는 부탁을 받은 남성의 연애 갈등 사연입니다.",
     "category": "연애·가족",
     "publishedAt": "2026-08-17T11:30:00+09:00",
-    "updatedAt": "2026-08-17T11:30:00+09:00",
+    "updatedAt": "2026-12-14T22:52:35+09:00",
     "url": "articles/2026/08/girlfriend-family-airport-pickup-debate/",
-    "communityId": "girlfriend-family-airport-pickup-20260817"
+    "communityId": "girlfriend-family-airport-pickup-20260817",
+    "topic": "commute",
+    "thumbnail": "/images/list/girlfriend-family-airport-pickup-debate.webp"
   },
   {
     "id": "orchard-in-laws-biweekly-visit-debate",
-    "title": "친정 과수원은 돕고 시댁은 격주 방문, 공평한 요구일까요?",
+    "title": "친정 과수원 일을 돕는 남편, 시댁도 격주로 방문하자고 합니다",
     "summary": "친정 과수원 일을 도와온 남편이 홀로 계신 어머니와 격주 식사를 요구하면서 벌어진 부부 갈등입니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-08-15T16:00:00+09:00",
-    "updatedAt": "2026-08-15T16:00:00+09:00",
+    "updatedAt": "2026-12-14T22:52:35+09:00",
     "url": "articles/2026/08/orchard-in-laws-biweekly-visit-debate/",
-    "communityId": "orchard-in-laws-visit-20260815"
+    "communityId": "orchard-in-laws-visit-20260815",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/orchard-in-laws-biweekly-visit-debate.webp"
   },
   {
     "id": "secret-carpool-debate",
-    "title": "남편의 3개월 비밀 카풀, 이건 불륜일까요?",
+    "title": "남편이 직장 동료와 3개월간 카풀한 사실을 숨겼습니다",
     "summary": "임신한 여직원과 3개월간 비밀 카풀을 하고 아내가 준비한 아침까지 건넨 남편. 선의인지 신뢰를 깬 행동인지 묻습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-08-15T14:00:00+09:00",
-    "updatedAt": "2026-08-15T14:00:00+09:00",
+    "updatedAt": "2026-12-14T22:52:35+09:00",
     "url": "articles/2026/08/secret-carpool-debate/",
-    "communityId": "secret-carpool-20260815"
+    "communityId": "secret-carpool-20260815",
+    "topic": "couples",
+    "thumbnail": "/images/list/secret-carpool-debate.webp"
   },
   {
     "id": "liver-donation-in-laws-debate",
-    "title": "시어머니에게 간을 공여했는데, 남편은 ‘계산적’이라 했습니다",
+    "title": "시어머니에게 간을 공여했는데 남편은 제가 계산적이라고 했습니다",
     "summary": "시어머니를 위해 간을 공여한 뒤 가족의 태도에 상처받았다는 온라인 사연. 헌신을 당연하게 여겨도 되는지 묻습니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-08-14T17:00:00+09:00",
-    "updatedAt": "2026-08-14T17:00:00+09:00",
+    "updatedAt": "2026-12-14T22:52:35+09:00",
     "url": "articles/2026/08/liver-donation-in-laws-debate/",
-    "communityId": "liver-donation-in-laws-20260814"
+    "communityId": "liver-donation-in-laws-20260814",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/liver-donation-in-laws-debate.webp"
   },
   {
     "id": "long-term-jeonse-expiration-debate",
-    "title": "20년 장기전세 만기, 계약대로 퇴거해야 할까요?",
+    "title": "서울 장기전세주택 20년 만기, 계약대로 퇴거해야 할까요?",
     "summary": "서울 장기전세주택의 첫 20년 만기가 다가오면서 계약 원칙과 장기 거주자의 주거 안정이 충돌하고 있습니다.",
     "category": "사회·주거",
     "publishedAt": "2026-08-14T15:00:00+09:00",
-    "updatedAt": "2026-08-14T15:00:00+09:00",
+    "updatedAt": "2026-12-14T22:52:35+09:00",
     "url": "articles/2026/08/long-term-jeonse-expiration-debate/",
-    "communityId": "long-term-jeonse-20260814"
+    "communityId": "long-term-jeonse-20260814",
+    "topic": "life",
+    "thumbnail": "/images/list/long-term-jeonse-expiration-debate.webp"
   },
   {
     "id": "mother-in-law-visit-divorce",
-    "title": "시어머니 방문을 미루자 했더니 남편은 이혼을 말했습니다",
+    "title": "시어머니 방문을 한 번 미루자 했더니 남편이 이혼을 말했습니다",
     "summary": "시어머니 방문을 이번 한 번만 미루고 싶다는 아내와 불공평하다는 남편. 가족 방문과 육아 도움의 기준을 두고 벌어진 부부 갈등입니다.",
     "category": "결혼·가족",
     "publishedAt": "2026-08-14T11:00:00+09:00",
-    "updatedAt": "2026-08-14T11:00:00+09:00",
+    "updatedAt": "2026-12-14T22:52:35+09:00",
     "url": "articles/2026/08/mother-in-law-visit-divorce/",
-    "communityId": "mother-in-law-visit-20260814"
-  },
-  {
-    "id": "nowfeed-preview",
-    "title": "뉴스를 넘기듯, 지금 필요한 정보만 한눈에",
-    "summary": "Nowfeed의 새로운 콘텐츠 경험을 소개하는 샘플 글입니다.",
-    "category": "기획",
-    "publishedAt": "2026-08-12T14:30:00+09:00",
-    "updatedAt": "2026-08-12T14:30:00+09:00",
-    "url": "articles/2026/08/nowfeed-preview/"
-  },
-  {
-    "id": "economy-preview",
-    "title": "오늘 확인해야 할 경제 일정, 세 가지로 정리",
-    "summary": "주요 발표와 시장 일정을 보여주는 데이터 카드 예시입니다.",
-    "category": "경제",
-    "publishedAt": "2026-08-12T13:40:00+09:00",
-    "updatedAt": "2026-08-12T13:40:00+09:00",
-    "url": "category/economy/"
-  },
-  {
-    "id": "tech-preview",
-    "title": "생활 속 기술 변화, 어려운 말 없이 빠르게 읽기",
-    "summary": "독자적인 문장으로 기술 흐름을 요약하는 예시입니다.",
-    "category": "IT·과학",
-    "publishedAt": "2026-08-12T12:15:00+09:00",
-    "updatedAt": "2026-08-12T12:15:00+09:00",
-    "url": "category/tech/"
+    "communityId": "mother-in-law-visit-20260814",
+    "topic": "inlaws",
+    "thumbnail": "/images/list/mother-in-law-visit-divorce.webp"
   }
 ]

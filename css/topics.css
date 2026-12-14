@@ -1,0 +1,47 @@
+.topic-strip {
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px;
+  margin-bottom:32px; font-size:13px; font-weight:600;
+}
+.topic-strip a {
+  padding:7px 14px; border-radius:24px; background:#fff;
+  color:#363835; border:1px solid #dedfd8;
+}
+.topic-strip a:first-child {color:#fff; background:#222520; border-color:#222520}
+.topic-strip a:hover,.topic-strip a:focus-visible {color:#ac3218; background:#fff2e8; border-color:#e26440}
+.nf-topics main {padding-block:46px 62px}
+.nf-topics h1 {font-size:clamp(30px,4vw,46px); line-height:1.23; letter-spacing:-.05em}
+.nf-topics main>p {font-size:16px; color:#5c6058; margin:12px 0 28px; word-break:keep-all}
+.nf-tiles {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.nf-tile {display:flex;align-items:center;gap:17px;border:1px solid #dedfd8;background:#fff;border-radius:16px;padding:14px}
+.nf-tile img {height:100px;width:32%;object-fit:cover;border-radius:11px}
+.nf-tile small {font-size:12px;color:#a73a22;font-weight:700}
+.nf-tile h2 {font-size:18px;line-height:1.45;letter-spacing:-.04em;margin-top:4px}
+.nf-crumb {display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px;font-size:13px;color:#767570;letter-spacing:0}
+.nf-crumb a:last-child {font-weight:700;color:#ac3218}
+.article-page .nf-related {order:4;width:100%;margin:34px 0 14px}
+.nf-related>div:first-child {display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:15px}
+.nf-related h2 {font-size:22px;letter-spacing:-1px}
+.nf-related>div:first-child a {font-size:13px;font-weight:700;color:#a83417}
+.nf-row {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.nf-row a {overflow:hidden;display:block;border-radius:14px;border:1px solid #dedfd8;background:white;color:#1b1d22}
+.nf-row img {display:block;width:100%;aspect-ratio:1.85;object-fit:cover}
+.nf-row strong {display:block;font-size:16px;line-height:1.5;letter-spacing:-.035em;word-break:keep-all;overflow-wrap:anywhere;padding:16px}
+.nf-tile:hover,.nf-row a:hover {border-color:#e26440;color:#a83417}
+@media(max-width:1000px){.nf-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){
+  .nf-tiles,.nf-row {grid-template-columns:1fr;gap:10px}
+  .nf-tile h2 {font-size:16px}
+  .nf-topics main {padding-block:26px 36px}
+  .nf-topics main>p {font-size:14px;margin-bottom:20px}
+  .nf-tile {gap:14px;padding:10px}
+  .nf-tile img {height:82px;width:96px}
+  .topic-strip {font-size:12px;gap:6px;margin-bottom:26px}
+  .topic-strip a {padding:5px 10px}
+  .nf-row a {display:flex;align-items:center}
+  .nf-row img {width:94px;min-height:90px;align-self:stretch;aspect-ratio:auto}
+  .nf-row strong {padding:12px;font-size:15px}
+  .nf-related h2 {font-size:19px}
+  .nf-related>div:first-child a {font-size:12px}
+  .nf-crumb {font-size:12px}
+  .home-page header nav {gap:12px;font-size:11px}
+}
