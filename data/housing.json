@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T07:45:45.098Z",
-  "displayTime": "2026.12.14 16:45",
+  "updatedAt": "2026-12-15T09:59:33.839Z",
+  "displayTime": "2026.12.15 18:59",
   "items": [
     {
       "id": "2026000595-2026000595",
@@ -64,7 +64,7 @@
       "publishedDate": "2026-12-04",
       "startDate": "2026-12-15",
       "endDate": "2026-12-18",
-      "status": "접수 예정",
+      "status": "접수 중",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621"
     },
     {
@@ -77,7 +77,7 @@
       "publishedDate": "2026-12-04",
       "startDate": "2026-12-15",
       "endDate": "2026-12-18",
-      "status": "접수 예정",
+      "status": "접수 중",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
     },
     {
