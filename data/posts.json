@@ -1,5 +1,38 @@
 [
   {
+    "id": "bus-ride-repeated-chat-alerts",
+    "title": "퇴근길 버스에서 30분째 울린 카톡 알림음, 줄여 달랬더니 독서실이냐고 물었어요",
+    "summary": "메시지가 올 때마다 옆자리 휴대전화에서 같은 목소리가 반복됐습니다. 30분쯤 지나 소리를 줄여 달라고 부탁했습니다.",
+    "category": "일상·고민",
+    "publishedAt": "2026-12-16T08:00:52.017486+09:00",
+    "updatedAt": "2026-12-16T08:00:52.017486+09:00",
+    "url": "articles/2026/12/bus-ride-repeated-chat-alerts/",
+    "topic": "commute",
+    "thumbnail": "/images/list/bus-ride-repeated-chat-alerts.webp"
+  },
+  {
+    "id": "personal-parcels-at-the-office-entrance",
+    "title": "회사 정문에서 개인 택배를 직접 찾아왔는데, 동료가 상사에게 건의했어요",
+    "summary": "택배 기사가 회사 정문 밖에 상자를 두고 문자를 보내면 직접 찾아왔습니다. 동료가 문제를 제기한 뒤 상사가 한 답변도 전했습니다.",
+    "category": "일상·고민",
+    "publishedAt": "2026-12-16T08:00:51.017486+09:00",
+    "updatedAt": "2026-12-16T08:00:51.017486+09:00",
+    "url": "articles/2026/12/personal-parcels-at-the-office-entrance/",
+    "topic": "work",
+    "thumbnail": "/images/list/personal-parcels-at-the-office-entrance.webp"
+  },
+  {
+    "id": "restaurant-taste-comment-within-earshot",
+    "title": "직원이 바로 옆에 있는데, 일행이 음식이 맛없다고 큰 소리로 말해요",
+    "summary": "같이 밥을 먹는 사람에게 왜 그렇게 크게 말하는지 물었습니다. 자기 돈을 내고 먹는데 왜 안 되느냐는 답이 돌아왔습니다.",
+    "category": "일상·고민",
+    "publishedAt": "2026-12-16T08:00:50.017486+09:00",
+    "updatedAt": "2026-12-16T08:00:50.017486+09:00",
+    "url": "articles/2026/12/restaurant-taste-comment-within-earshot/",
+    "topic": "service",
+    "thumbnail": "/images/list/restaurant-taste-comment-within-earshot.webp"
+  },
+  {
     "id": "after-shift-delivery-for-a-regular",
     "title": "퇴근하려는데 단골 주문을 기다렸다가 배달하고 가래요",
     "summary": "걸어서 5~7분 거리의 단골집에 한 번 음식을 가져다드린 뒤, 매주 퇴근길 배달을 맡게 된 아르바이트생의 사연입니다.",

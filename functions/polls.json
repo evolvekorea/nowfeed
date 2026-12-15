@@ -310,5 +310,17 @@
   "after-shift-delivery-for-a-regular": [
     "positive",
     "negative"
+  ],
+  "restaurant-taste-comment-within-earshot": [
+    "positive",
+    "negative"
+  ],
+  "personal-parcels-at-the-office-entrance": [
+    "positive",
+    "negative"
+  ],
+  "bus-ride-repeated-chat-alerts": [
+    "positive",
+    "negative"
   ]
 }
