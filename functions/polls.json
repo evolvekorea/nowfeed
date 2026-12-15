@@ -298,5 +298,17 @@
   "closed-chicken-shop-ten-coupons-next-branch": [
     "positive",
     "negative"
+  ],
+  "gukbap-less-broth-without-asking": [
+    "positive",
+    "negative"
+  ],
+  "subway-regular-seat-on-the-way-home": [
+    "positive",
+    "negative"
+  ],
+  "after-shift-delivery-for-a-regular": [
+    "positive",
+    "negative"
   ]
 }
