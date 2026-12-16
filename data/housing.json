@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T05:53:08.419Z",
-  "displayTime": "2026.12.16 14:53",
+  "updatedAt": "2026-12-16T17:04:39.589Z",
+  "displayTime": "2026.12.17 02:04",
   "items": [
     {
       "id": "2026000595-2026000595",
@@ -29,19 +29,6 @@
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
     },
     {
-      "id": "2026000618-2026000618",
-      "name": "의왕역 한신더휴(조합원 취소분)",
-      "region": "경기",
-      "type": "민영",
-      "address": "경기도 의왕시 삼동 244-1번지 일원",
-      "households": 16,
-      "publishedDate": "2026-12-02",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-17",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618"
-    },
-    {
       "id": "2026000621-2026000621",
       "name": "의정부법조타운지구 S1블록 공공분양주택",
       "region": "경기",
@@ -66,6 +53,19 @@
       "endDate": "2026-12-18",
       "status": "접수 중",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
+    },
+    {
+      "id": "2026000634-2026000634",
+      "name": "영등 해모로 에클라임",
+      "region": "전북",
+      "type": "민영",
+      "address": "전북특별자치도 익산시 영등동 530-1번지",
+      "households": 393,
+      "publishedDate": "2026-12-16",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-23",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634"
     },
     {
       "id": "2026000644-2026000644",
