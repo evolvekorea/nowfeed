@@ -1,5 +1,38 @@
 [
   {
+    "id": "pub-customer-personal-question",
+    "title": "호출벨을 눌러 몸무게를 묻는 손님, 대답 없이 자리를 피했어요",
+    "summary": "호프집 손님이 두 차례 몸무게를 물었습니다. 말없이 자리를 피한 직원은 계산대에서 서비스직과 맞지 않는 것 같다는 말을 들었습니다.",
+    "category": "일상·고민",
+    "publishedAt": "2026-12-17T08:03:11.769395+09:00",
+    "updatedAt": "2026-12-17T08:03:11.769395+09:00",
+    "url": "articles/2026/12/pub-customer-personal-question/",
+    "topic": "service",
+    "thumbnail": "/images/list/pub-customer-personal-question.webp"
+  },
+  {
+    "id": "restaurant-reservation-during-break",
+    "title": "오후 4시, 식당 브레이크 타임에 예약 전화를 하면 민폐일까요?",
+    "summary": "오후 5시 영업인데 4시 반부터 줄을 서는 파스타집입니다. 바빠지기 전에 전화하려던 손님과 직원이 쉴 때는 기다리자는 친구의 의견이 갈렸습니다.",
+    "category": "일상·고민",
+    "publishedAt": "2026-12-17T08:03:10.769395+09:00",
+    "updatedAt": "2026-12-17T08:03:10.769395+09:00",
+    "url": "articles/2026/12/restaurant-reservation-during-break/",
+    "topic": "service",
+    "thumbnail": "/images/list/restaurant-reservation-during-break.webp"
+  },
+  {
+    "id": "office-perfume-asking-twice",
+    "title": "동료 향수 때문에 머리가 아프다고 말했는데, 며칠 뒤 다시 향이 나요",
+    "summary": "한 번 얘기를 꺼내고 며칠은 괜찮았습니다. 사무실에 다시 짙은 향이 남기 시작하자 같은 말을 두 번 하기가 망설여집니다.",
+    "category": "일상·고민",
+    "publishedAt": "2026-12-17T08:03:09.769395+09:00",
+    "updatedAt": "2026-12-17T08:03:09.769395+09:00",
+    "url": "articles/2026/12/office-perfume-asking-twice/",
+    "topic": "work",
+    "thumbnail": "/images/list/office-perfume-asking-twice.webp"
+  },
+  {
     "id": "bus-ride-repeated-chat-alerts",
     "title": "퇴근길 버스에서 30분째 울린 카톡 알림음, 줄여 달랬더니 독서실이냐고 물었어요",
     "summary": "메시지가 올 때마다 옆자리 휴대전화에서 같은 목소리가 반복됐습니다. 30분쯤 지나 소리를 줄여 달라고 부탁했습니다.",

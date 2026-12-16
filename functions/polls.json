@@ -322,5 +322,17 @@
   "bus-ride-repeated-chat-alerts": [
     "positive",
     "negative"
+  ],
+  "office-perfume-asking-twice": [
+    "positive",
+    "negative"
+  ],
+  "restaurant-reservation-during-break": [
+    "positive",
+    "negative"
+  ],
+  "pub-customer-personal-question": [
+    "positive",
+    "negative"
   ]
 }
