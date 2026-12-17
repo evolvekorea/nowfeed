@@ -1,33 +1,7 @@
 {
-  "updatedAt": "2026-12-17T12:53:33.761Z",
-  "displayTime": "2026.12.17 21:53",
+  "updatedAt": "2026-12-17T21:59:17.487Z",
+  "displayTime": "2026.12.18 06:59",
   "items": [
-    {
-      "id": "2026000595-2026000595",
-      "name": "용인반도체클러스터 라온프라이빗 파크원",
-      "region": "경기",
-      "type": "민영",
-      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
-      "households": 564,
-      "publishedDate": "2026-12-04",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-17",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595"
-    },
-    {
-      "id": "2026000547-2026000547",
-      "name": "서초 롯데캐슬 아트팰리스",
-      "region": "서울",
-      "type": "민영",
-      "address": "서울특별시 서초구 서초동 1448번지",
-      "households": 146,
-      "publishedDate": "2026-12-03",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-17",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
-    },
     {
       "id": "2026000621-2026000621",
       "name": "의정부법조타운지구 S1블록 공공분양주택",
@@ -157,6 +131,32 @@
       "endDate": "2026-12-23",
       "status": "접수 예정",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606"
+    },
+    {
+      "id": "2026000447-2026000447",
+      "name": "더루나스535",
+      "region": "광주",
+      "type": "민영",
+      "address": "전남광주통합특별시 북구 용두동 296-1 번지 일원",
+      "households": 173,
+      "publishedDate": "2026-12-11",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-23",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447"
+    },
+    {
+      "id": "2026000646-2026000646",
+      "name": "힐스테이트 고덕엘리스트 A35BL",
+      "region": "경기",
+      "type": "국민",
+      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
+      "households": 753,
+      "publishedDate": "2026-12-17",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-24",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
     }
   ]
 }
