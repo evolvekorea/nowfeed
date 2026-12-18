@@ -1,33 +1,7 @@
 {
-  "updatedAt": "2026-12-18T12:32:58.435Z",
-  "displayTime": "2026.12.18 21:32",
+  "updatedAt": "2026-12-18T21:53:19.200Z",
+  "displayTime": "2026.12.19 06:53",
   "items": [
-    {
-      "id": "2026000621-2026000621",
-      "name": "의정부법조타운지구 S1블록 공공분양주택",
-      "region": "경기",
-      "type": "국민",
-      "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
-      "households": 354,
-      "publishedDate": "2026-12-04",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-18",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621"
-    },
-    {
-      "id": "2026000617-2026000617",
-      "name": "의정부법조타운지구 S3블록 공공분양주택",
-      "region": "경기",
-      "type": "국민",
-      "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
-      "households": 544,
-      "publishedDate": "2026-12-04",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-18",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
-    },
     {
       "id": "2026000634-2026000634",
       "name": "영등 해모로 에클라임",
@@ -157,6 +131,32 @@
       "endDate": "2026-12-24",
       "status": "접수 예정",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
+    },
+    {
+      "id": "2026000645-2026000645",
+      "name": "힐스테이트 고덕엘리스트 A34BL",
+      "region": "경기",
+      "type": "국민",
+      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
+      "households": 679,
+      "publishedDate": "2026-12-17",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-24",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645"
+    },
+    {
+      "id": "2026000640-2026000640",
+      "name": "힐스테이트 고덕엘리스트 A31BL",
+      "region": "경기",
+      "type": "국민",
+      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
+      "households": 690,
+      "publishedDate": "2026-12-17",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-24",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640"
     }
   ]
 }
