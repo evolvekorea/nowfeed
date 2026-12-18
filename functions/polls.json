@@ -334,5 +334,17 @@
   "pub-customer-personal-question": [
     "positive",
     "negative"
+  ],
+  "office-snacks-for-delivery-drivers": [
+    "positive",
+    "negative"
+  ],
+  "one-stall-cafe-restroom-complaint": [
+    "positive",
+    "negative"
+  ],
+  "manager-carpool-forty-vs-ten": [
+    "positive",
+    "negative"
   ]
 }
