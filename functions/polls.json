@@ -358,5 +358,17 @@
   "presentation-day-pet-funeral-handover": [
     "positive",
     "negative"
+  ],
+  "five-dishes-for-two-table-for-four": [
+    "positive",
+    "negative"
+  ],
+  "cafe-one-menu-three-drinks-two-desserts": [
+    "positive",
+    "negative"
+  ],
+  "going-home-during-ninety-minute-lunch": [
+    "positive",
+    "negative"
   ]
 }
