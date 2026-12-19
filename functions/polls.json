@@ -346,5 +346,17 @@
   "manager-carpool-forty-vs-ten": [
     "positive",
     "negative"
+  ],
+  "express-bus-rest-stop-eleven-minutes": [
+    "positive",
+    "negative"
+  ],
+  "cafe-half-price-payment-reversal": [
+    "positive",
+    "negative"
+  ],
+  "presentation-day-pet-funeral-handover": [
+    "positive",
+    "negative"
   ]
 }
