@@ -370,5 +370,17 @@
   "going-home-during-ninety-minute-lunch": [
     "positive",
     "negative"
+  ],
+  "lunar-new-year-gifts-and-cash-in-slow-season": [
+    "positive",
+    "negative"
+  ],
+  "old-friend-asks-to-join-my-company": [
+    "positive",
+    "negative"
+  ],
+  "delivery-rider-pickup-counter-chin-gesture": [
+    "positive",
+    "negative"
   ]
 }
