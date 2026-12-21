@@ -382,5 +382,17 @@
   "delivery-rider-pickup-counter-chin-gesture": [
     "positive",
     "negative"
+  ],
+  "taking-turns-paying-for-lunch-and-extra-dumplings": [
+    "positive",
+    "negative"
+  ],
+  "solo-cafe-corner-seat-after-payment": [
+    "positive",
+    "negative"
+  ],
+  "weekend-birthday-plans-and-cancelled-office-party": [
+    "positive",
+    "negative"
   ]
 }
