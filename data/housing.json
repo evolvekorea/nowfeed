@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T13:52:40.523Z",
-  "displayTime": "2026.12.22 22:52",
+  "updatedAt": "2026-12-22T22:58:35.007Z",
+  "displayTime": "2026.12.23 07:58",
   "items": [
     {
       "id": "2026000634-2026000634",
@@ -27,19 +27,6 @@
       "endDate": "2027-01-05",
       "status": "접수 중",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
-    },
-    {
-      "id": "2026000635-2026000635",
-      "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
-      "region": "경기",
-      "type": "민영",
-      "address": "경기도 시흥시 은행동 289-31번지 일원",
-      "households": 3,
-      "publishedDate": "2026-12-11",
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-22",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635"
     },
     {
       "id": "2026000629-2026000629",
@@ -157,6 +144,19 @@
       "endDate": "2026-12-24",
       "status": "접수 중",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640"
+    },
+    {
+      "id": "2026000648-2026000648",
+      "name": "수원당수지구 B-3블록 공공분양주택",
+      "region": "경기",
+      "type": "국민",
+      "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
+      "households": 394,
+      "publishedDate": "2026-12-18",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-30",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
     }
   ]
 }
