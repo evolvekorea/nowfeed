@@ -394,5 +394,17 @@
   "weekend-birthday-plans-and-cancelled-office-party": [
     "positive",
     "negative"
+  ],
+  "workplace-shared-restroom-lock": [
+    "positive",
+    "negative"
+  ],
+  "cafe-tangerines-outside-food": [
+    "positive",
+    "negative"
+  ],
+  "former-coworker-room-and-carpool": [
+    "positive",
+    "negative"
   ]
 }
