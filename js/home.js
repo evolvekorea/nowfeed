@@ -6,10 +6,10 @@
   let category='전체';
   const topic=p=>p.category?.startsWith('연애')?'연애':p.category?.startsWith('결혼')?'결혼·가족':'일상·고민';
   function filter() {
-    const q=search.value.trim().toLowerCase();
+    const q=search.value.trim().toLowerCase().replace(/\s+/g, "");
     let count=0;
     [...grid.children].forEach(card=>{
-      const match=(category==='전체'||card.dataset.topic===category)&&`${card.textContent} ${card.dataset.summary}`.toLowerCase().includes(q);
+      const match=(category==='전체'||card.dataset.topic===category)&&`${card.textContent} ${card.dataset.summary}`.toLowerCase().replace(/\s+/g, "").includes(q);
       card.hidden=!match;if(match)count++;
     });
     document.querySelector('#count').textContent=count;
@@ -81,10 +81,10 @@
       latest?.replaceChildren(...posts.slice(0,3).map(latestCard));
       grid.replaceChildren(...posts.map(storyCard));
       filter();
-      loadCommunityStats(posts);
+      loadCommunityStats();
     }catch{/* Preserve the server-rendered stories. */}
   }
-  async function loadCommunityStats(posts) {
+  async function loadCommunityStats() {
     try {
       const version='12.17.1';
       const [{initializeApp,getApp,getApps},firestore]=await Promise.all([
@@ -93,8 +93,11 @@
       ]);
       const app=getApps().length?getApp():initializeApp(window.NOWFEED_FIREBASE_CONFIG);
       const db=firestore.getFirestore(app);
-      await Promise.allSettled(posts.map(async post=>{
-        const id=post.communityId||post.id;
+      const loaded=new Set();
+      async function showStats(id){
+        if(loaded.has(id))return;
+        loaded.add(id);
+
         if(!/^[a-z0-9-]+$/.test(id))return;
         const [comments,poll]=await Promise.allSettled([
           firestore.getCountFromServer(firestore.collection(db,'stories',id,'comments')),
@@ -111,7 +114,19 @@
         if(pieces.length)document.querySelectorAll('.story-stats').forEach(el=>{
           if(el.dataset.communityId===id)el.textContent=pieces.join(' · ');
         });
-      }));
+      }
+      const stats=document.querySelectorAll('.story-stats[data-community-id]');
+      if(!('IntersectionObserver' in window)) {
+        for(const node of stats)showStats(node.dataset.communityId);
+        return;
+      }
+      const observer=new IntersectionObserver(entries=>{
+        for(const entry of entries)if(entry.isIntersecting){
+          observer.unobserve(entry.target);
+          showStats(entry.target.querySelector('.story-stats').dataset.communityId);
+        }
+      },{rootMargin:'300px'});
+      for(const el of stats)observer.observe(el.closest('a'));
     } catch {/* Leave counts hidden if the service is unavailable. */}
   }
   refreshStories();

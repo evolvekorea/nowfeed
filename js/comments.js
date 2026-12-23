@@ -65,6 +65,7 @@
       if (currentUser?.uid !== uid) return;
       myChoice = response.data.choice;
       voteCounts = response.data.counts;
+      document.dispatchEvent(new Event('nf-vote-saved'));
       window.nowfeedToast?.('투표가 저장됐어요.');
     } catch {
       window.nowfeedToast?.('투표를 저장하지 못했습니다. 잠시 후 다시 시도해 주세요.');
@@ -506,6 +507,7 @@
 
     try {
       await firestoreApi.add(text, currentUser, currentProfile);
+      document.dispatchEvent(new Event('nf-comment-saved'));
       input.value = '';
       if (count) count.textContent = '0';
       window.nowfeedToast?.('댓글이 등록됐어요.');

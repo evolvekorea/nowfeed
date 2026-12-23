@@ -1,10 +1,11 @@
 """Run on the repo or with a site-content-publisher bundle directory."""
-import json, sys, re
+import json, sys, re, runpy
 from pathlib import Path
 from urllib.parse import urljoin,urlsplit,unquote
 from xml.etree import ElementTree as ET
 from bs4 import BeautifulSoup
 
+connected=runpy.run_path(str(Path(__file__).with_name('focus.py')))['connected']
 root=Path.cwd()
 stage=Path(sys.argv[1])/'stage' if len(sys.argv)>1 else root
 origin='https://nowfeed.co.kr/'
@@ -22,7 +23,9 @@ assert [urljoin(origin,a['href']) for a in home.select('#latest-stories a')]==ur
 assert [a.text for a in home.select('#story-grid a h3')]==[p['title'] for p in posts]
 sm=[n.text for n in ET.parse(file('sitemap.xml')).findall('.//{*}loc')]
 topics=set('topics/'+p['topic']+'/' for p in posts)
-assert len(set(sm))==len(sm) and set(sm)==set(urls)|{origin+x for x in topics|{'topics/','','about/','contact/','privacy/','terms/'}}
+collections=json.loads(file('scripts/collections.json').read_text(encoding='utf8'))
+extra={'topics/'+c['key']+'/' for c in collections}
+assert len(set(sm))==len(sm) and set(sm)==set(urls)|{origin+x for x in topics|extra|{'topics/','','about/','contact/','privacy/','terms/'}}
 rss=ET.parse(file('rss.xml')).findall('channel/item')
 assert [i.findtext('link') for i in rss]==[i.findtext('guid') for i in rss]==urls[:20]
 for i,p in zip(rss,posts):
@@ -35,6 +38,19 @@ for url,d in docs.items():
         if u.netloc!='nowfeed.co.kr':continue
         name=unquote(u.path).lstrip('/')
         assert file(name).is_file() or file(name+'/index.html' if name else 'index.html').is_file(),(url,name)
+hubs={}
+for path in extra:
+    page=docs[origin+path]
+    cases=page.select('.nf-case')
+    assert len(cases)>=3 and docs[origin+'topics/'].select_one(f'a[href="/{path}"]')
+    assert len(cases)==len({e.select_one('.nf-lead')['href'] for e in cases})
+    hubs[path]={urljoin(origin,e.select_one('.nf-lead')['href']) for e in cases}
+    for case in cases:
+        src=docs[urljoin(origin,case.select_one('.nf-lead')['href'])]
+        assert case.select_one('[data-poll]')['data-poll']==src.body['data-story-id']
+        assert text(case.h3)==text(src.select_one('#vote-title'))
+        for tag,choice in zip(case.select('.nf-compare div'),src.select('[data-vote] strong')):
+            assert text(choice) in text(tag)
 for topic in topics:
     assert [urljoin(origin,n['href']) for n in docs[origin+topic].select('.nf-tile')]==[u for u,p in zip(urls,posts) if topic=='topics/'+p['topic']+'/']
 for url,p in zip(urls,posts):
@@ -50,7 +66,13 @@ for url,p in zip(urls,posts):
     assert 'G-M99DTHDB7Z' in str(d) and 'pann.nate.com' not in str(d)
     related=[urljoin(url,a['href']) for a in d.select('.nf-row a')]
     assert url not in related and len(related)==len(set(related))>=2 and set(related)<=set(urls)
-    assert all(posts[urls.index(other)]['topic']==p['topic'] for other in related)
+    assert all(posts[urls.index(other)]['topic']==p['topic'] or connected(p,posts[urls.index(other)]) or any({url,other}<=group for group in hubs.values()) for other in related)
+    if d.select_one('.story-cover img'):
+        webp=d.select_one('.story-cover picture source[type="image/webp"]')
+        assert webp and p['thumbnail'] in webp['srcset']
+        for opt in webp['srcset'].split(','):
+            raw=file(opt.split()[0].lstrip('/')).read_bytes()
+            assert raw[:4]==b'RIFF' and raw[8:12]==b'WEBP'
     old=root/p['url']/'index.html'
     if stage!=root and old.exists():
         before=BeautifulSoup(old.read_text(encoding='utf8'),'html.parser')

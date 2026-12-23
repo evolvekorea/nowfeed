@@ -1,4 +1,5 @@
 """Refresh a prepared publisher bundle before validation and apply. No live writes."""
+import runpy
 import sys, json, hashlib, subprocess, re
 from pathlib import Path
 from html import escape as esc
@@ -52,9 +53,10 @@ def render(s):
     return str(s).rstrip()+'\n'
 
 def common(s):
-    for sel in ['link[href="/css/topics.css"]','link[type="application/rss+xml"]']:
+    for sel in ['link[href^="/css/topics.css"]','link[type="application/rss+xml"]','script[src^="/js/discovery.js"]']:
         for n in s.select(sel): n.decompose()
-    s.head.append(s.new_tag('link',href='/css/topics.css',rel='stylesheet'))
+    s.head.append(s.new_tag('link',href='/css/topics.css?v=20261223',rel='stylesheet'))
+    s.head.append(s.new_tag('script',attrs={'src':'/js/discovery.js?v=20261223','defer':''}))
     s.head.append(s.new_tag('link',rel='alternate',type='application/rss+xml',href=SITE+'/rss.xml',title='나우피드 최신 사연'))
 
 def thumb(p):
@@ -78,18 +80,30 @@ for p in posts:
         raise ValueError(f"Choose a topic for {p['id']} from {list(TOPICS)} in staged data/posts.json")
     key=p['id']
     src='images/og-'+key+'.png'
-    dest='images/list/'+key+'.webp'
-    if not source(dest).exists() or ((STAGE/src).exists() and not (STAGE/dest).exists()):
-        jobs.append(dict(src=src,dest=dest))
-    p['thumbnail']='/'+dest
+    for folder,width,quality in [('list',640,83),('story',1320,81)]:
+        if folder=='story' and 'story-cover' not in read(p['url']+'index.html'):
+            continue
+        dest='images/'+folder+'/'+key+'.webp'
+        staged=(STAGE/src).exists()
+        if not source(dest).exists() or (staged and not (STAGE/dest).exists()):
+            jobs.append(dict(src=src,dest=dest,width=width,quality=quality,staged=staged))
+    p['thumbnail']='/images/list/'+key+'.webp'
 if jobs:
-    subprocess.run(['node',str(source('scripts/story-thumbnails.cjs'))],
+    subprocess.run(['node',str(Path(__file__).with_name('story-thumbnails.cjs'))],
         input=json.dumps(dict(root=str(ROOT),stage=str(STAGE),items=jobs)).encode(),check=True)
 posts.sort(key=lambda p:datetime.fromisoformat(p['publishedAt']),reverse=True)
 write('data/posts.json',json.dumps(posts,ensure_ascii=False,indent=2)+'\n')
 groups={k:[p for p in posts if p['topic']==k] for k in TOPICS}
 by_path={'/'+p['url']:p for p in posts}
+focus=runpy.run_path(str(Path(__file__).with_name('focus.py')))
+collections=json.loads(read('scripts/collections.json'))
+ids={p['id']:p for p in posts}
+membership,suggestions=focus['prepare'](posts,collections)
+assert len(set(c['key'] for c in collections)|set(TOPICS))==len(collections)+len(TOPICS)
+polls={}
 home=soup(read('index.html'))
+for tag in home.select('script[src*="/js/home.js"]'):tag['src']='/js/home.js?v=20261223'
+for el in home.select('.nf-guides'):el.decompose()
 common(home)
 for selector in ['#story-grid a.story','#latest-stories a']:
     cards=home.select(selector)
@@ -97,6 +111,7 @@ for selector in ['#story-grid a.story','#latest-stories a']:
     assert [a['href'] for a in cards]==expected,'Check fallback: '+selector
     for card in cards:
         p=by_path[card['href']]
+        card.img['alt']=''
         card.h3.string=p['title']
         card.img['src']=p['thumbnail']
         if card.has_attr('data-summary'): card['data-summary']=p['summary']
@@ -104,6 +119,9 @@ for el in home.select('.topic-strip'): el.decompose()
 strip='<div class="wrap topic-strip"><a href="/topics/">주제별 모아보기 <span>↗</span></a>'
 strip+=''.join(f'<a href="{topic_url(k)}">{v[0]}</a>' for k,v in TOPICS.items())+'</div>'
 home.select_one('#stories').insert_before(soup(strip).div)
+shelf=soup(focus['shelf'](collections)).div
+shelf['class'].append('wrap')
+home.select_one('.topic-strip').insert_before(shelf)
 write('index.html',render(home))
 brand={'@type':'Organization','name':'나우피드','url':SITE+'/'}
 root_crumb=[('나우피드','/'),('주제별 사연','/topics/')]
@@ -127,6 +145,16 @@ for p in posts:
     for n in s.select('meta[property="og:image"],meta[name="twitter:image"]'): n['content']=image
     alt=s.select_one('.story-cover img')
     s.select_one('meta[property="og:image:alt"]')['content']=alt['alt'] if alt else title
+    if alt:
+        pic=alt.find_parent('picture')
+        if pic:pic.replace_with(alt.extract())
+        pic=s.new_tag('picture')
+        alt.wrap(pic)
+        pic.insert(0,s.new_tag('source',attrs={'type':'image/webp','srcset':f'{p["thumbnail"]} 640w, /images/story/{p["id"]}.webp 1320w','sizes':'(max-width: 940px) 94vw, 900px'}))
+        alt['fetchpriority']='high'
+    for script in s.select('script[src*="/js/comments.js"]'): script['src']='/js/comments.js?v=20261223'
+    polls[p['id']]=(s.select_one('#vote-title').get_text(' ',strip=True),
+        [s.select_one(f'[data-vote="{k}"] strong').get_text(' ',strip=True) for k in ('positive','negative')])
     topic=TOPICS[key][0]
     link=topic_url(key)
     schema={'@context':'https://schema.org','@type':'Article','headline':title,
@@ -135,18 +163,19 @@ for p in posts:
         'author':dict(brand,url=SITE+'/about/'),'publisher':brand,
         'mainEntityOfPage':{'@type':'WebPage','@id':url,'breadcrumb':crumbs(root_crumb+[(topic,link),(title,'/'+p['url'])])}}
     s.select_one('script[type="application/ld+json"]').string=encode(schema)
-    for n in s.select('.nf-related,.nf-crumb'): n.decompose()
+    for n in s.select('.nf-related,.nf-crumb,.nf-jump'): n.decompose()
     for n in s.select('.story-body > p'):
         if n.a and n.get_text(strip=True).startswith('관련 사연 ·'): n.decompose()
     breadcrumb=f'<div class="nf-crumb"><a href="/">홈</a> / <a href="/topics/">주제별 사연</a> / <a href="{link}">{topic}</a></div>'
     s.select_one('#story-title').insert_before(soup(breadcrumb).div)
-    peers=groups[key]
-    pos=peers.index(p)
-    # Neighbours within the same subject, with shared words as a tie-breaker.
-    def rank(q):
-        words=lambda x:set(re.findall(r'[가-힣]{2,}',x['title']+' '+x['summary']))
-        return (-len(words(p)&words(q)),abs(peers.index(q)-pos))
-    related=sorted((q for q in peers if q!=p),key=rank)[:3]
+    related=suggestions[p['id']]
+    focus_links=membership[p['id']]
+    if focus_links:
+        c=focus_links[0]
+        link=topic_url(c['key'])
+        topic=c['label']
+        jump=f'<a class="nf-jump" href="{link}"><span>사연 비교</span>{esc(topic)} · {len(c["items"])}편 보기 ↗</a>'
+        s.select_one('.vote-panel').insert_after(soup(jump).a)
     links=''.join(f'<a href="/{q["url"]}">{thumb(q)}<strong>{esc(q["title"])}</strong></a>' for q in related)
     section=f'<section class="nf-related" aria-label="관련 사연"><div><h2>함께 읽을 사연</h2><a href="{link}">{topic} 더 보기 ↗</a></div><div class="nf-row">{links}</div></section>'
     s.select_one('.content-grid').append(soup(section).section)
@@ -155,12 +184,20 @@ for p in posts:
         rss_body[url]=f'<p><img src="{image}" alt="{esc(title)}"></p>'+''.join(
             '<p>'+esc(n.get_text(' ',strip=True))+'</p>' for n in s.select('.story-body > p:not(.story-opinion-prompt)'))
 
-def topic_page(key=None):
+def topic_page(key=None,collection=None):
     title,desc=TOPICS[key] if key else ('주제별 사연','직장 점심부터 결혼식과 명절까지, 궁금한 주제를 골라 사연을 읽고 투표해 보세요.')
-    items=groups[key] if key else list(TOPICS)
+    if collection:
+        key=collection['key']
+        title,desc=collection['label'],collection['description']
+        items=[ids[x['id']] for x in collection['items']]
+    else:
+        items=groups[key] if key else list(TOPICS)
     page=topic_url(key) if key else '/topics/'
     heading=title+' 사연' if key else title
     meta_title=heading+' 모아보기 | 나우피드'
+    if collection:
+        heading=collection['title']
+        meta_title=heading+' | 나우피드'
     pic=SITE+('/images/og-'+items[0]['id']+'.png' if key else '/images/nowfeed-share-20261014.jpg')
     data={'@context':'https://schema.org','@type':'CollectionPage','name':heading,'url':SITE+page,
           'description':desc,'inLanguage':'ko-KR','breadcrumb':crumbs(root_crumb+([(title,page)] if key else [])),
@@ -188,6 +225,13 @@ def topic_page(key=None):
     footer.select_one('.brand')['href']='/'
     chips=''.join(f'<a href="{topic_url(k)}">{v[0]}</a>' for k,v in TOPICS.items() if k!=key)
     nav=f'<div class="topic-strip"><a href="/topics/">모든 주제</a>{chips}</div>' if key else ''
+    if collection:
+        nav='<div class="nf-crumb"><a href="/topics/">주제별 사연</a> / 사연 비교</div>'
+        body=focus['render_cases'](collection,ids,polls,thumb)
+        body+='<div class="nf-more">'+focus['shelf']([c for c in collections if c!=collection])+'</div>'
+    else:
+        relevant=[c for c in collections if not key or any(ids[x['id']]['topic']==key for x in c['items'])]
+        body=focus['shelf'](relevant)+f'<div class="nf-tiles">{"".join(cards)}</div>'
     html=f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{meta_title}</title><meta name="description" content="{desc}">
@@ -197,9 +241,9 @@ def topic_page(key=None):
 <meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/css/home.css?v=20261114b">
 <script type="application/ld+json">{encode(data)}</script>
 </head><body class="home-page nf-topics">{header}
-<main class="wrap"><h1>{heading}</h1><p>{desc}</p>{nav}
-<div class="nf-tiles">{''.join(cards)}</div></main>{footer}</body></html>"""
+<main class="wrap">{nav if collection else ''}<h1>{esc(heading)}</h1><p>{esc(desc)}</p>{'' if collection else nav}{body}</main>{footer}</body></html>"""
     s=soup(html)
+    if collection:s.head.append(s.new_tag('script',attrs={'defer':'','src':'/js/firebase-config.js'}))
     for n in home.select('head script'):
         if 'googletagmanager.com/' in n.get('src','') or "gtag('config'" in (n.string or ''):
             s.head.append(soup(str(n)).script)
@@ -208,13 +252,14 @@ def topic_page(key=None):
 
 topic_page()
 for key in TOPICS: topic_page(key)
+for c in collections:topic_page(collection=c)
 
 def xml_file(path,root):
     ET.indent(root)
     write(path,'<?xml version="1.0" encoding="UTF-8"?>\n'+ET.tostring(root,encoding='unicode')+'\n')
 
 site=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
-for url in ['/', '/about/', '/contact/', '/terms/', '/privacy/', '/topics/', *map(topic_url,TOPICS),*by_path]:
+for url in ['/', '/about/', '/contact/', '/terms/', '/privacy/', '/topics/', *map(topic_url,TOPICS),*(topic_url(c['key']) for c in collections),*by_path]:
     node=ET.SubElement(site,'url')
     ET.SubElement(node,'loc').text=SITE+url
     if url in by_path: ET.SubElement(node,'lastmod').text=by_path[url]['updatedAt'][:10]
