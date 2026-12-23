@@ -406,5 +406,17 @@
   "former-coworker-room-and-carpool": [
     "positive",
     "negative"
+  ],
+  "intern-part-time-work-resume": [
+    "positive",
+    "negative"
+  ],
+  "label-design-recycling-wording": [
+    "positive",
+    "negative"
+  ],
+  "friends-taxi-fare-second-pickup": [
+    "positive",
+    "negative"
   ]
 }

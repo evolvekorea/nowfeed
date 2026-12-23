@@ -1,5 +1,38 @@
 [
   {
+    "id": "friends-taxi-fare-second-pickup",
+    "title": "친구 집에 들러 나온 택시비 1만 7천 원, 중간에 탄 친구 몫은 8천 원일까요?",
+    "summary": "따로 가면 1만 3천 원과 8천 원, 같이 타면 1만 7천 원입니다. 두 친구는 아낀 4천 원을 어떻게 나눌지 두고 다퉜습니다.",
+    "category": "일상·고민",
+    "publishedAt": "2026-12-24T08:02:36.220999+09:00",
+    "updatedAt": "2026-12-24T08:02:36.220999+09:00",
+    "url": "articles/2026/12/friends-taxi-fare-second-pickup/",
+    "topic": "commute",
+    "thumbnail": "/images/list/friends-taxi-fare-second-pickup.webp"
+  },
+  {
+    "id": "label-design-recycling-wording",
+    "title": "라벨에 ‘재활용해 보세요’라고 쓴 막내, ‘해 주세요’는 명령 같대요",
+    "summary": "간결한 라벨을 부탁한 선배와 그림과 글꼴을 고른 막내 직원은 분리배출을 안내하는 말투에서도 의견이 갈렸습니다.",
+    "category": "일상·고민",
+    "publishedAt": "2026-12-24T08:02:35.220999+09:00",
+    "updatedAt": "2026-12-24T08:02:35.220999+09:00",
+    "url": "articles/2026/12/label-design-recycling-wording/",
+    "topic": "work",
+    "thumbnail": "/images/list/label-design-recycling-wording.webp"
+  },
+  {
+    "id": "intern-part-time-work-resume",
+    "title": "인턴 첫날, 사수는 통역보다 카페 알바 경험이 있어야 한다고 했어요",
+    "summary": "인턴 동기의 이력서엔 긴 아르바이트 경력이 있었습니다. 사수가 두 사람을 비교하는 일은 첫날부터 식사 자리까지 이어졌습니다.",
+    "category": "일상·고민",
+    "publishedAt": "2026-12-24T08:02:34.220999+09:00",
+    "updatedAt": "2026-12-24T08:02:34.220999+09:00",
+    "url": "articles/2026/12/intern-part-time-work-resume/",
+    "topic": "work",
+    "thumbnail": "/images/list/intern-part-time-work-resume.webp"
+  },
+  {
     "id": "former-coworker-room-and-carpool",
     "title": "옛 직장 동료가 한두 달 방을 빌려 달래요. 월 20만 원에 출퇴근도 함께요",
     "summary": "1년 만에 연락한 옛 상사가 같은 회사에 면접을 보러 왔습니다. 채용 이야기가 오가던 중 집을 구할 때까지 함께 지낼 수 있느냐고 물었습니다.",
