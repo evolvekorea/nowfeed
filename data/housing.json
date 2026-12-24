@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T13:42:50.687Z",
-  "displayTime": "2026.12.24 22:42",
+  "updatedAt": "2026-12-24T22:47:26.224Z",
+  "displayTime": "2026.12.25 07:47",
   "items": [
     {
       "id": "2026000644-2026000644",
@@ -14,58 +14,6 @@
       "endDate": "2027-01-05",
       "status": "접수 중",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
-    },
-    {
-      "id": "2026000610-2026000610",
-      "name": "남한산성입구역 한신더휴 아르크엘",
-      "region": "경기",
-      "type": "민영",
-      "address": "경기도 성남시 중원구 금광동 4071번지 일원",
-      "households": 140,
-      "publishedDate": "2026-12-11",
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-24",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610"
-    },
-    {
-      "id": "2026000646-2026000646",
-      "name": "힐스테이트 고덕엘리스트 A35BL",
-      "region": "경기",
-      "type": "국민",
-      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
-      "households": 753,
-      "publishedDate": "2026-12-17",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-24",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
-    },
-    {
-      "id": "2026000645-2026000645",
-      "name": "힐스테이트 고덕엘리스트 A34BL",
-      "region": "경기",
-      "type": "국민",
-      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
-      "households": 679,
-      "publishedDate": "2026-12-17",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-24",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645"
-    },
-    {
-      "id": "2026000640-2026000640",
-      "name": "힐스테이트 고덕엘리스트 A31BL",
-      "region": "경기",
-      "type": "국민",
-      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
-      "households": 690,
-      "publishedDate": "2026-12-17",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-24",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640"
     },
     {
       "id": "2026000648-2026000648",
@@ -157,6 +105,58 @@
       "endDate": "2026-12-31",
       "status": "접수 예정",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569"
+    },
+    {
+      "id": "2026000623-2026000623",
+      "name": "대전도안 라온프라이빗",
+      "region": "대전",
+      "type": "민영",
+      "address": "대전광역시 서구 도안동 1573 번지 일원",
+      "households": 264,
+      "publishedDate": "2026-12-17",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-30",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623"
+    },
+    {
+      "id": "2026000613-2026000613",
+      "name": "장안 솔렌시아 아파트",
+      "region": "서울",
+      "type": "민영",
+      "address": "서울특별시 동대문구 장안동 330.-6,10번지",
+      "households": 39,
+      "publishedDate": "2026-12-21",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-06",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
+    },
+    {
+      "id": "2026000652-2026000652",
+      "name": "서대문포레스트힐 중앙하이츠",
+      "region": "서울",
+      "type": "민영",
+      "address": "서울특별시 서대문구 홍은동 322-1 일원",
+      "households": 77,
+      "publishedDate": "2026-12-24",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-07",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652"
+    },
+    {
+      "id": "2026000608-2026000608",
+      "name": "디에이치 반포124",
+      "region": "서울",
+      "type": "민영",
+      "address": "서울특별시 서초구 반포동 810번지 일대",
+      "households": 1801,
+      "publishedDate": "2026-12-24",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-07",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608"
     }
   ]
 }
