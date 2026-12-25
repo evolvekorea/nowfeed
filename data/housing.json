@@ -1,20 +1,7 @@
 {
-  "updatedAt": "2026-12-25T13:35:32.735Z",
-  "displayTime": "2026.12.25 22:35",
+  "updatedAt": "2026-12-25T22:47:28.340Z",
+  "displayTime": "2026.12.26 07:47",
   "items": [
-    {
-      "id": "2026000644-2026000644",
-      "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
-      "region": "경기",
-      "type": "국민",
-      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
-      "households": 301,
-      "publishedDate": "2026-12-11",
-      "startDate": "2026-12-21",
-      "endDate": "2027-01-05",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
-    },
     {
       "id": "2026000648-2026000648",
       "name": "수원당수지구 B-3블록 공공분양주택",
@@ -157,6 +144,19 @@
       "endDate": "2027-01-07",
       "status": "접수 예정",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608"
+    },
+    {
+      "id": "2026000651-2026000651",
+      "name": "영등포자이 디그니티(조합원 취소분)",
+      "region": "서울",
+      "type": "민영",
+      "address": "서울특별시 영등포구 양평동1가 265-1 일원",
+      "households": 4,
+      "publishedDate": "2026-12-23",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-06",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651"
     }
   ]
 }
