@@ -1,85 +1,7 @@
 {
-  "updatedAt": "2026-12-30T14:08:44.921Z",
-  "displayTime": "2026.12.30 23:08",
+  "updatedAt": "2026-12-30T23:31:57.557Z",
+  "displayTime": "2026.12.31 08:31",
   "items": [
-    {
-      "id": "2026000648-2026000648",
-      "name": "수원당수지구 B-3블록 공공분양주택",
-      "region": "경기",
-      "type": "국민",
-      "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
-      "households": 394,
-      "publishedDate": "2026-12-18",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-30",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
-    },
-    {
-      "id": "2026000642-2026000642",
-      "name": "지웰 엘리움 양주 덕계역(2회차)",
-      "region": "경기",
-      "type": "민영",
-      "address": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)",
-      "households": 240,
-      "publishedDate": "2026-12-18",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-30",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642"
-    },
-    {
-      "id": "2026000641-2026000641",
-      "name": "엘리프 진주",
-      "region": "경남",
-      "type": "민영",
-      "address": "경상남도 진주시 판문동 242-1 일원",
-      "households": 588,
-      "publishedDate": "2026-12-18",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-30",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641"
-    },
-    {
-      "id": "2026000628-2026000628",
-      "name": "영종에테르자이르네",
-      "region": "인천",
-      "type": "민영",
-      "address": "인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL)",
-      "households": 438,
-      "publishedDate": "2026-12-18",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-30",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
-    },
-    {
-      "id": "2026000620-2026000620",
-      "name": "괴정역 푸르지오 더 센트럴",
-      "region": "부산",
-      "type": "민영",
-      "address": "부산광역시 사하구 괴정동 530-13번지 일원",
-      "households": 228,
-      "publishedDate": "2026-12-18",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-30",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620"
-    },
-    {
-      "id": "2026000616-2026000616",
-      "name": "검단 서해그랑블 라비에",
-      "region": "인천",
-      "type": "민영",
-      "address": "인천광역시 검단구 왕길동 산136번지 일원",
-      "households": 620,
-      "publishedDate": "2026-12-18",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-30",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
-    },
     {
       "id": "2026000569-2026000569",
       "name": "에르노 클래식 청주",
@@ -94,19 +16,6 @@
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569"
     },
     {
-      "id": "2026000623-2026000623",
-      "name": "대전도안 라온프라이빗",
-      "region": "대전",
-      "type": "민영",
-      "address": "대전광역시 서구 도안동 1573 번지 일원",
-      "households": 264,
-      "publishedDate": "2026-12-17",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-30",
-      "status": "접수 중",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623"
-    },
-    {
       "id": "2026000613-2026000613",
       "name": "장안 솔렌시아 아파트",
       "region": "서울",
@@ -116,7 +25,7 @@
       "publishedDate": "2026-12-21",
       "startDate": "2026-12-31",
       "endDate": "2027-01-06",
-      "status": "접수 예정",
+      "status": "접수 중",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
     },
     {
@@ -157,6 +66,84 @@
       "endDate": "2027-01-06",
       "status": "접수 예정",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651"
+    },
+    {
+      "id": "2026000636-2026000636",
+      "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+      "region": "경기",
+      "type": "민영",
+      "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+      "households": 52,
+      "publishedDate": "2026-12-28",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-11",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636"
+    },
+    {
+      "id": "2026820016-2026820016",
+      "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+      "region": "경기",
+      "type": "국민",
+      "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-1블록",
+      "households": 357,
+      "publishedDate": "2026-12-30",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-19",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016"
+    },
+    {
+      "id": "2026000647-2026000647",
+      "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+      "region": "경기",
+      "type": "민영",
+      "address": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL",
+      "households": 734,
+      "publishedDate": "2026-12-30",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-13",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647"
+    },
+    {
+      "id": "2026000534-2026000534",
+      "name": "천안역 파크드림 리센트",
+      "region": "충남",
+      "type": "민영",
+      "address": "충청남도 천안시 서북구 성정동 212-1번지 일원",
+      "households": 267,
+      "publishedDate": "2026-12-24",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-20",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534"
+    },
+    {
+      "id": "2026000656-2026000656",
+      "name": "고양창릉지구 S-2블록 공공분양주택",
+      "region": "경기",
+      "type": "국민",
+      "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+      "households": 773,
+      "publishedDate": "2026-12-30",
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-27",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656"
+    },
+    {
+      "id": "2026000655-2026000655",
+      "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+      "region": "경기",
+      "type": "국민",
+      "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+      "households": 284,
+      "publishedDate": "2026-12-30",
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-27",
+      "status": "접수 예정",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655"
     }
   ]
 }
